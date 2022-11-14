@@ -38,12 +38,5 @@ The implementation is composed of the following nodes:
 * MTComponentCells
 * MTPatternCells
 
-MST:
-MSTPolarCells
-MSTTemplateCells
-
-Alert:
-AlertProcess
-
-TestAttention:
-FeedbackProcess
+**TestAttention:**
+* FeedbackProcess
