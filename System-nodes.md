@@ -21,6 +21,9 @@ The implementation is composed of the following nodes:
 * V2CurvatureCells
 * V2CornerMotion
 
+**V3:**
+* V3DisparityRange
+
 **V4:**
 * V4SimpleShapeCells
 * V4SimpleShapeScaleInv
