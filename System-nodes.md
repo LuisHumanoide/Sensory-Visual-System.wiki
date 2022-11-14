@@ -1,34 +1,42 @@
-# The implementation is composed of the following nodes:
+The implementation is composed of the following nodes:
 
-## RETINA:
-RetinaProcess
-BasicMotion
+**RETINA:**
+* RetinaProcess
+* BasicMotion
 
-## LGN:
-LGNSimpleOpponentCells
+**LGN:**
+* LGNSimpleOpponentCells
 
-## V1:
-V1DoubleOpponent
-V1SimpleCells
-V1ComplexCells
-V1HyperComplex
-V1BinocularSimpleCells
-V1BinocularComplexCells
-V1BinocularMergeProcess
+**V1:**
+* V1DoubleOpponent
+* V1SimpleCells
+* V1ComplexCells
+* V1HyperComplex
+* V1BinocularSimpleCells
+* V1BinocularComplexCells
+* V1BinocularMergeProcess
 
-## V2:
-V2AngularCells
-V2CurvatureCells
-V2CornerMotion
+**V2:**
+* V2AngularCells
+* V2CurvatureCells
+* V2CornerMotion
 
-V4:
-V4SimpleShapeCells
-V4SimpleShapeScaleInv
-V4Color
+**V4:**
+* V4SimpleShapeCells
+* V4SimpleShapeScaleInv
+* V4Color
 
-MT:
-MTComponentCells
-MTPatternCells
+**MT:**
+* MTComponentCells
+* MTPatternCells
+
+**MST:**
+* MSTPolarCells
+* MSTTemplateCells
+
+**Alert:**
+* MTComponentCells
+* MTPatternCells
 
 MST:
 MSTPolarCells
