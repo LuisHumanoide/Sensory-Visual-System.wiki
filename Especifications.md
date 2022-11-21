@@ -47,8 +47,8 @@ The implementation is composed of the following nodes:
 
 # Process diagram
 
+![image](https://user-images.githubusercontent.com/23487475/203028101-06b76b99-1044-4227-b98e-cfb6211b823e.png)
 
-![image](https://user-images.githubusercontent.com/23487475/203027920-2d42e255-3570-447a-af03-dfdfcfe721e7.png)
 
 
 # Packacke diagram
