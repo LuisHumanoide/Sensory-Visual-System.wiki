@@ -1,3 +1,33 @@
+# Requeriments
+•	Windows
+
+•	Java
+
+•	Java SDK: The system needs to be run from the environment
+
+•	NetBeans: Version 13 is recommended
+
+•	OpenCV: The system uses a dll, the file is "opencv_java455.dll" and is in the root folder of the project. https://opencv.org/
+
+•	opencv-455.jar
+
+•	kmiddle.jar: Middleware jar library.
+
+# Installation
+
+First, it is necessary to go to the GitHub site, clone the project or download it. The address at which the project is located is as follows:
+
+https://github.com/LuisHumanoide/MiddlewareVision
+
+After that, the project must be opened in the NetBeans environment; it has not yet been tested if the project can be imported without problems in other environments. NetBeans can be found at:
+
+https://netbeans.apache.org/download/index.html
+
+Once loaded into NetBeans, the project should run smoothly.
+
+
+# Running the project
+
 Once the project is downloaded in Netbeans, if the requirements are met, the system can be run
 
 The GUI of the system is the following:
