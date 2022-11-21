@@ -129,3 +129,24 @@ The label showing the **Filter Sum** value is the total sum of the Gabor filter;
 The tool also has a drag and drop function, which allows you to use another image as a test image when modifying Gabor filter values, as shown in the image below:
 
 ![image](https://user-images.githubusercontent.com/23487475/202978468-1029bb5e-744b-46b5-a930-18a34310905c.png)
+
+# Velocity list
+
+It is possible to configure the speeds at which the motion processing will be performed, the speed is a Delta x / Delta t ratio. The window where the speeds are configured is as follows:
+
+![image](https://user-images.githubusercontent.com/23487475/202979486-e6ece261-a2e2-4f39-bdc2-73a9aa4c6102.png)
+
+# Disparities list
+
+The following tool is useful for editing the absolute and relative disparity values.
+
+![image](https://user-images.githubusercontent.com/23487475/202981274-a0f7e9bd-1880-4d38-9c5a-ddd7b8ea1823.png)
+
+To configure **absolute disparities**, the minimum value of the disparity must be set in the **From** field, which must be an integer (it can be positive or negative). The maximum value of the disparity must be put in the **to** field.
+Finally, in the steps field, is the number of disparity steps to be taken. That is, if it is generated from 0 to 10 in 5 steps, the values will be: 0,2,4,6,8,10 (There is an extra step).
+
+The **relative disparities** are configured in the central part of the window. The center field is the desired disparity, and the **range** field is the standard deviation of the Gaussian, which represents which disparity values will consider. To update the display of the graphs you have to save twice (due to a bug where it does not update the first time).
+
+
+
+
