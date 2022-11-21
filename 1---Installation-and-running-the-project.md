@@ -1,3 +1,4 @@
+
 # Requeriments
 •	Windows
 
@@ -15,7 +16,9 @@
 
 # Installation
 
-First, it is necessary to go to the GitHub site, clone the project or download it. The address at which the project is located is as follows:
+First, it is necessar
+[Cuayollotl visual sensory system manual.pdf](https://github.com/LuisHumanoide/MiddlewareVision/files/10054149/Cuayollotl.visual.sensory.system.manual.pdf)
+y to go to the GitHub site, clone the project or download it. The address at which the project is located is as follows:
 
 https://github.com/LuisHumanoide/MiddlewareVision
 
