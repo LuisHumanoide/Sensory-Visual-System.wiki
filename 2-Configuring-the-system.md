@@ -152,5 +152,79 @@ To configure **absolute disparities**:
 The **relative disparities** are configured in the central part of the window. The center field is the desired disparity, and the **range** field is the standard deviation of the Gaussian, which represents which disparity values will consider. To update the display of the graphs you have to save twice (due to a bug where it does not update the first time).
 
 
+# Receptive field list
+
+This tool functions as a general editor of receptive fields, which are composed of a combination of Gaussians. 
+
+![image](https://user-images.githubusercontent.com/23487475/202996552-1799331a-9241-463f-a939-f7e14f64ddbf.png)
+
+The left side consists of:
+
+•	**A folder selector:** Used to choose the folder of the type of receptive fields. The receptive fields of hypercomplex cells are placed in RFV1HC, the angular selectivity template of V2 is in RFV2, and the simple shape patches of V4 are in RFV4.
+
+•	Below the folder selector, you will find the list of files.
+
+The central part consists of the list of values that make up the Gaussians. The Gaussians are the two dimensional version defined as:
+
+![image](https://user-images.githubusercontent.com/23487475/202996708-b6d5e26b-ecc2-458e-b12c-b658d94130f3.png)
+
+The values of the tables are:
+
+* **rx** = is the x width of the gaussian, represent the value sigmaX.
+
+* **ry** = is the y width, represents the value sigmaY.
+
+* **x** = is the center in the x coordinate, represents x0.
+
+* **y** = is the y center represents y0.
+
+* **Amp** = Is, the amplitude, represents A.
+
+* **angle** = Is the rotation angle of the Gaussian. When the Gaussian filter is generated, a rotation operation is then performed.
+
+* **comb** = It is the label of the Gaussian, it is useful for simple form patches in V4, where V2 matrices have a key, and through that field, it is specified on which V2 matrix will be worked.
+
+* **size** = the size of the receptive field. The size is changed in the first row; if that happens, automatically, the size of the other rows will change.
+
+The name of the file is specified in the Name field. In the Scales field, specify the scales in which the file will be saved; the scale numbers must be written separated by commas. Example:
+
+```
+1,1.5,2,2.5
+```
+
+This would generate 4 files named:
+
+```
+Name_1.0.txt
+Name_1.5.txt
+Name_2.0.txt
+Name_2.5.txt
+```
+The OpenGaussianVisualizer buttons open the Gaussian viewer and editor, where values can be copied and pasted.
+
+## Editing the Gaussians
+
+Gaussian components can be edited in this tool. It is useful to configure the parameters in an intuitive way, besides having functions to normalize values.
+
+![image](https://user-images.githubusercontent.com/23487475/203003061-221043fe-1408-47b9-b3a5-c892d8ca9424.png)
+
+The **normalize** button is used so that the sum of the Gaussian filter is 1, since when the Gaussian values are modified and the sum is greater than 1 there is a brightness saturation. The normalize button updates the value of A.
+
+The **copy** button is used to copy the Gaussian values and paste them into the list of Gaussian filters. Just like the paste button, paste the values from the list of gaussians. Just like the **paste** button, paste the values from the list of gaussians **Copy/Paste for the visualizer**.
+A second gaussian can be activated in the editor, useful for testing with gaussian difference filters.
+
+![image](https://user-images.githubusercontent.com/23487475/203003225-46013dda-d2da-47d8-b061-20b13d8710a9.png)
+
+•	**Balance in 0** is helpful for the sum of the two filters to be 0, useful for work with difference of Gaussians.
+
+•	**Fill with 0** fills the second gaussian with 0s.
+
+•	**Copy values** copy the values from the first gaussian to the second.
+
+•	The second **normalize** button will normalize the second gaussian so that the summation will be -1.
+
+Also, the editor supports the drag-and-drop function.
+Finally, in other sections of the documentation, the steps for creating the receptive fields are mentioned in more details
+
 
 
