@@ -1,4 +1,3 @@
-
 # Requeriments
 •	Windows
 
