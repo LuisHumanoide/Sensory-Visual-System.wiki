@@ -87,3 +87,45 @@ In the system it is also possible to drag and drop images. The images should be 
 Several types of Gabor filters can be used in the system to perform the edge detection process with specific orientations at various spatial scales. To do this, in the **Tools** tab, click on **Gabor Bank List**. A list of Gabor filter types will appear; it is essential to keep at least one type of filter.
 
 ![image](https://user-images.githubusercontent.com/23487475/202977738-bfd2aaf6-f8f8-4455-8568-fee740ea7a7f.png)
+
+The meaning of the colums of the table are described below:
+
+•	**kSize:** This is the kernel size of the filter.
+
+•	**Sigma:** It is the sigma value of the Gabor filter.
+
+•	**Lambda:** It is the lambda value of the Gabor filter; it helps to set the spatial frequency of the filter.
+
+•	**Gamma:** Gamma value of the Gabor filter.
+
+•	**Psi(even):** It is helpful for setting the phase of the even filter; in the simple cells, one filter has psi=0, and the second has psi=the defined value by the user. The recommended value is 1.57.
+
+•	**Theta:** Rotation of the filter, it is recommend to keep it at 0.
+
+Once the list of configured filters is ready, it is very important to save it by pressing the **Save** button.
+
+To understand better how the values of the table affect the shape of the Gabor filter, it’s better to use the editor of Gabor filters.
+
+## Editing the Gabor filters
+
+The Gabor filter editor allows to set the Gabor filter values and to observe its effect when convolving an image. Once we have selected a row of the table, we can click on Edit Filter and the following window will be displayed:
+
+![image](https://user-images.githubusercontent.com/23487475/202978121-f0206ace-5467-4cbb-a69d-e490e5577774.png)
+
+The values can be easily modified by positioning on a numeric field and pressing the **up** and **down** arrow keys. The filter value will be automatically modified, and the convolution will be performed automatically.
+
+Using the Slider **Zoom filter**, we can increase the size of the Gabor filter image to appreciate it better.
+
+Once the desired filter is obtained, press the **Copy Values** button and paste the values into the Gabor filter list by pressing the _Paste_ button. If we copy the values of a row from the Gabor filter list, they can be pasted into the filter editor by pressing the **Paste** button.
+
+The **LatexCopy** button is used to copy the filter values in Latex format, which is useful for specifying the values performed in an experiment. The example output when pressing this button is:
+
+```latex
+\sigma=1.40,\lambda=0.42,\gamma=0.64
+```
+
+The label showing the **Filter Sum** value is the total sum of the Gabor filter; for the filter to work optimally, the sum must be 0. The value obtained is the sum total of the pixels of the positive and negative regions of the filter.
+
+The tool also has a drag and drop function, which allows you to use another image as a test image when modifying Gabor filter values, as shown in the image below:
+
+![image](https://user-images.githubusercontent.com/23487475/202978468-1029bb5e-744b-46b5-a930-18a34310905c.png)
