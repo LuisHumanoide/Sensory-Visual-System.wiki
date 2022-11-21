@@ -142,8 +142,12 @@ The following tool is useful for editing the absolute and relative disparity val
 
 ![image](https://user-images.githubusercontent.com/23487475/202981274-a0f7e9bd-1880-4d38-9c5a-ddd7b8ea1823.png)
 
-To configure **absolute disparities**, the minimum value of the disparity must be set in the **From** field, which must be an integer (it can be positive or negative). The maximum value of the disparity must be put in the **to** field.
-Finally, in the steps field, is the number of disparity steps to be taken. That is, if it is generated from 0 to 10 in 5 steps, the values will be: 0,2,4,6,8,10 (There is an extra step).
+To configure **absolute disparities**:
+* The minimum value of the disparity must be set in the **From** field, which must be an integer (it can be positive or negative). 
+
+* The maximum value of the disparity must be put in the **to** field.
+
+* Finally, in the **steps** field, is the number of disparity steps to be taken. That is, if it is generated from 0 to 10 in 5 steps, the values will be: 0,2,4,6,8,10 (There is an extra step).
 
 The **relative disparities** are configured in the central part of the window. The center field is the desired disparity, and the **range** field is the standard deviation of the Gaussian, which represents which disparity values will consider. To update the display of the graphs you have to save twice (due to a bug where it does not update the first time).
 
