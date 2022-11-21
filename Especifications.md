@@ -47,9 +47,9 @@ The implementation is composed of the following nodes:
 
 # Process diagram
 
-The process diagram was generated with Graphviz in the system
 
-![proccessDiagram](https://user-images.githubusercontent.com/23487475/201583256-d1a98f21-fc44-4ce8-948c-4bf74ea5784c.png)
+![image](https://user-images.githubusercontent.com/23487475/203027920-2d42e255-3570-447a-af03-dfdfcfe721e7.png)
+
 
 # Packacke diagram
 
