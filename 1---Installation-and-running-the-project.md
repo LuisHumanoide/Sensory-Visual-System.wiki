@@ -1,7 +1,3 @@
-[**PDF version here**](https://drive.google.com/file/d/1Xbq2vQDLFlBZuqe3w95CjaK4EviZSJQF/view?usp=sharing)
-
-***
-
 # Requeriments
 •	Windows
 
