@@ -48,7 +48,7 @@ The implementation is composed of the following nodes:
 # Activity diagram
 This is the activity diagram where the arrows correspond to the spikes sent to small nodes
 
-![image](https://user-images.githubusercontent.com/23487475/203028101-06b76b99-1044-4227-b98e-cfb6211b823e.png)
+![image](https://user-images.githubusercontent.com/23487475/203215224-3d1a2fce-c8d2-49e3-98a6-ed774fb4c693.png)
 
 # Packacke diagram
 
