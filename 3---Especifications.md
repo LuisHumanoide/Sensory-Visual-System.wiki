@@ -45,13 +45,14 @@ The implementation is composed of the following nodes:
 **TestAttention:**
 * _**FeedbackProcess:**_ Process to test the modulation mechanism, send a modulation matrix to several matrices
 
-# Process diagram
+# Activity diagram
+This is the activity diagram where the arrows correspond to the spikes sent to small nodes
 
 ![image](https://user-images.githubusercontent.com/23487475/203028101-06b76b99-1044-4227-b98e-cfb6211b823e.png)
 
-
-
 # Packacke diagram
+
+The system package diagram is as follows
 
 ![image](https://user-images.githubusercontent.com/23487475/203017365-fe271d86-b087-4d19-aed2-eff7fffb990a.png)
 
