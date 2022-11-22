@@ -56,6 +56,43 @@ The system package diagram is as follows
 
 ![image](https://user-images.githubusercontent.com/23487475/203017365-fe271d86-b087-4d19-aed2-eff7fffb990a.png)
 
+##  SRC folder structure
+
+```
+├───generator
+│   └───graph
+├───gui
+│   └───components
+├───imgio
+├───mapOpener
+├───matrix
+├───middlewareVision
+│   ├───config
+│   └───nodes
+│       ├───External
+│       └───Visual
+│           ├───LGN
+│           ├───MST
+│           ├───MT
+│           ├───Retina
+│           ├───V1
+│           ├───V2
+│           ├───V3
+│           └───V4
+├───MiniPrograms
+├───spike
+├───utils
+│   └───filters
+└───VisualMemory
+    ├───LGNCells
+    ├───MSTCells
+    ├───MTCells
+    ├───V1Cells
+    ├───V2Cells
+    ├───V3Cells
+    └───V4Cells
+```
+
 
 
 
