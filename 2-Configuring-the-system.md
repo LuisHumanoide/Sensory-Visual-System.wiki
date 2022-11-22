@@ -226,5 +226,27 @@ A second gaussian can be activated in the editor, useful for testing with gaussi
 Also, the editor supports the drag-and-drop function.
 Finally, in other sections of the documentation, the steps for creating the receptive fields are mentioned in more details
 
+# Curvature filter editor
+
+The curvature editor allows the creation of files for the realization of the curvature detection process. These filters consist of a series of Gabor filters positioned on a curved radius, the display is as follows:
+
+![image](https://user-images.githubusercontent.com/23487475/203188888-95806f91-40d5-41c7-95dd-129cd92fc1fa.png)
+
+The Gabor Filter fields are the parameters of the Gabor filters that are positioned on a curved radius. 
+The Curvature parameters are:
+* **Radius:** The radius of curvature
+* **Angle disp:** The angular displacement
+* **Kernel rotation:** I think it is useless
+* **N filters:** Number of Gabor filters to be positioned on the curved trajectory
+* **Mul factor:** The value that multiplies activation
+In **filter image** is shown the visualization of the filters, which shows the Gabor filters oriented in a curved path:
+
+![image](https://user-images.githubusercontent.com/23487475/203188968-9198b9bb-e8a1-4eea-be0f-e2a0f3f25d71.png)
+
+The **generate** button is used to perform the process of detecting the specific curvature once the values are set.
+
+The **paste** button is used to paste the values that have been copied from the Gabor filter editor.
+
+The **name** field is the name of the filter, it is recommended to name it with the radius of curvature, for example r32.
 
 
