@@ -31,8 +31,14 @@ In the same Tools panel, you can find the Configuration File button, which opens
 	<dtExpCont>1</dtExpCont>
 	<dxRotation>1</dxRotation>
 	<dtRotation>1</dtRotation>
+	<!--DEFAULT IMAGES OF THE FILTER EDITORS-->
+	<filterEditorImage>ConfigFiles/Paris.JPG</filterEditorImage>
+	<filterImageWidth>250</filterImageWidth>
+	<filterImageHeight>250</filterImageHeight>
+	<curvatureEditorImage>ConfigFiles/circles.JPG</curvatureEditorImage>
+	<curvatureImageWidth>200</curvatureImageWidth>
+	<curvatureImageHeight>200</curvatureImageHeight>
 </Configuration>
-
 ```
 
 The fields in the XML file are described below:
@@ -52,6 +58,8 @@ The fields in the XML file are described below:
 •	**V4 COLOR:** Settings for configuring the color labeling process in V4.
 
 •	**MST RADIAL:** Values for configuring radial motion detection in MST.
+
+•	**DEFAULT IMAGES OF THE FILTER EDITORS:** Settings for configuring the filter editing tools.
 
 If the configuration file is modified, it is recommended to **close and restart the system.**
 
@@ -248,5 +256,25 @@ The **generate** button is used to perform the process of detecting the specific
 The **paste** button is used to paste the values that have been copied from the Gabor filter editor.
 
 The **name** field is the name of the filter, it is recommended to name it with the radius of curvature, for example r32.
+
+# Configure the example images 
+
+it is possible to change the example images by changing the path in the configuration file
+
+```xml
+	<!--DEFAULT IMAGES OF THE FILTER EDITORS-->
+	<filterEditorImage>ConfigFiles/Paris.JPG</filterEditorImage>
+	<filterImageWidth>250</filterImageWidth>
+	<filterImageHeight>250</filterImageHeight>
+	<curvatureEditorImage>ConfigFiles/circles.JPG</curvatureEditorImage>
+	<curvatureImageWidth>200</curvatureImageWidth>
+	<curvatureImageHeight>200</curvatureImageHeight>
+```
+
+* **filterEditorImage** Refers to the images used in the Gabor and Gaussian filter editor.
+* **curvatureEditorImage** Refers to the images used in the curvature editor.
+
+Additionally the dimensions in which the images will be displayed can be changed.
+
 
 
