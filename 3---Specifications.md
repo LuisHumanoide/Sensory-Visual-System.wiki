@@ -56,41 +56,239 @@ The system package diagram is as follows
 
 ![image](https://user-images.githubusercontent.com/23487475/203017365-fe271d86-b087-4d19-aed2-eff7fffb990a.png)
 
-##  SRC folder structure
+##  Project structure
 
 ```
 ├───generator
+│   │   DirectoryFrame.form
+│   │   DirectoryFrame.java
+│   │   Java2sAutoComboBox.java
+│   │   Java2sAutoTextField.java
+│   │   NodeGenerator.form
+│   │   NodeGenerator.java
+│   │   ProcessList.java
+│   │   SmallNodeList.form
+│   │   SmallNodeList.java
+│   │   test.java
+│   │   visualizerTest.form
+│   │   visualizerTest.java
+│   │
 │   └───graph
+│           GArea.java
+│           GSmallNode.java
+│           MGraph.java
+│
 ├───gui
+│   │   ActivityFrame.java
+│   │   Controls.form
+│   │   Controls.java
+│   │   ControlsPanel.form
+│   │   ControlsPanel.java
+│   │   Frame.form
+│   │   Frame.java
+│   │   FrameActivity.java
+│   │   GUI.form
+│   │   GUI.java
+│   │   GUIActivity.java
+│   │   GUITest.form
+│   │   GUITest.java
+│   │   ImageSelection.java
+│   │   Listener.java
+│   │   RetinaPanel.java
+│   │   RetinaPanel3.form
+│   │   RetinaPanel3.java
+│   │   ToolsJPanel.form
+│   │   ToolsJPanel.java
+│   │   Visualizer.java
+│   │   VisualizerFrame.form
+│   │   VisualizerFrame.java
+│   │
 │   └───components
+│           DisparityPanel.form
+│           DisparityPanel.java
+│           ListPanel.form
+│           ListPanel.java
+│           VisPanel.form
+│           VisPanel.java
+│
 ├───imgio
+│       RetinalImageIO.java
+│       RetinalTextIO.java
+│
 ├───mapOpener
+│       ActivationMaps.java
+│       AmapViewer.form
+│       AmapViewer.java
+│       Convertor.java
+│       OpenObjectTest.java
+│
 ├───matrix
+│       ArrayMatrix.java
+│       DoubleArray.java
+│       FloatLabel.java
+│       FloatLabelMatrix.java
+│       Label.java
+│       labelMatrix.java
+│       matrix.java
+│       MatrixSerialization.java
+│       MultiChannelMatrix.java
+│       SimpleCellMatrix.java
+│
 ├───middlewareVision
 │   ├───config
+│   │       AreaNames.java
+│   │       Init.java
+│   │       XMLReader.java
+│   │
 │   └───nodes
 │       ├───External
+│       │       Alert.java
+│       │       AlertFrame.form
+│       │       AlertFrame.java
+│       │       AlertProcess.java
+│       │       AttentionTrigger.form
+│       │       AttentionTrigger.java
+│       │       FeedbackProccess.java
+│       │       TestAttention.java
+│       │
 │       └───Visual
 │           ├───LGN
+│           │       LGN.java
+│           │       LGNSimpleOpponentCells.java
+│           │
 │           ├───MST
+│           │       MST.java
+│           │       MSTPolarCells.java
+│           │       MSTTemplateCells.java
+│           │
 │           ├───MT
+│           │       MT.java
+│           │       MTComponentCells.java
+│           │       MTPatternCells.java
+│           │
 │           ├───Retina
+│           │       BasicMotion.java
+│           │       Retina.java
+│           │       RetinaProccess.java
+│           │
 │           ├───V1
+│           │       ReichardtMotion.java
+│           │       V1.java
+│           │       V1BinocularComplexCells.java
+│           │       V1BinocularMergeProcess.java
+│           │       V1BinocularSimpleCells.java
+│           │       V1ComplexCells.java
+│           │       V1DoubleOpponent.java
+│           │       V1HyperComplex.java
+│           │       V1MotionCells.java
+│           │       V1MotionCells2.java
+│           │       V1MotionCellsNew.java
+│           │       V1SimpleCells.java
+│           │
 │           ├───V2
+│           │       V2.java
+│           │       V2AngularCells.java
+│           │       V2CornerMotion.java
+│           │       V2CurvatureCells.java
+│           │
 │           ├───V3
+│           │       V3.java
+│           │       V3DisparityRange.java
+│           │
 │           └───V4
+│                   V4.java
+│                   V4Color.java
+│                   V4SimpleShapeCells.java
+│                   V4SimpleShapeScaleInv.java
+│
 ├───MiniPrograms
+│       CurvatureRF.form
+│       CurvatureRF.java
+│       DisparityList.form
+│       DisparityList.java
+│       GaborFilterVisualizer.form
+│       GaborFilterVisualizer.java
+│       GaborList.form
+│       GaborList.java
+│       GaussianVisualizer.form
+│       GaussianVisualizer.java
+│       IoCImplementation.form
+│       IoCImplementation.java
+│       MotionV1Speeds.form
+│       MotionV1Speeds.java
+│       RF.java
+│       RFGeneratorNew.form
+│       RFGeneratorNew.java
+│       RFlist.java
+│
 ├───spike
+│       Location.java
+│       LongSpike.java
+│       Modalities.java
+│
 ├───utils
+│   │   ColorUtils.java
+│   │   Config.java
+│   │   Convertor.java
+│   │   FileUtils.java
+│   │   Functions.java
+│   │   layoutManager.java
+│   │   MathFunctions.java
+│   │   MatrixUtils.java
+│   │   MotionLabelIndex.java
+│   │   Msg.java
+│   │   numSync.java
+│   │   PairFilter.java
+│   │   Scalr.java
+│   │   SpecialKernels.java
+│   │
 │   └───filters
+│           CurvatureFilter.java
+│           GaborFilter.java
+│
 └───VisualMemory
+    │   Cell.java
+    │   InitCellMemory.java
+    │   LabeledCells.java
+    │   MotionCell.java
+    │
     ├───LGNCells
+    │       LGNBank.java
+    │       SimpleOpponentCells.java
+    │
     ├───MSTCells
+    │       MSTPolar.java
+    │
     ├───MTCells
+    │       ComponentCells.java
+    │       MTBank.java
+    │       PatternCells.java
+    │
     ├───V1Cells
+    │       ComplexCells.java
+    │       DoubleOpponentCells.java
+    │       HypercomplexCells.java
+    │       MotionCellsV1.java
+    │       SimpleCells.java
+    │       StereoscopicCells.java
+    │       StereoscopicMergedCells.java
+    │       V1Bank.java
+    │
     ├───V2Cells
+    │       AngleCells.java
+    │       CornerMotionCells.java
+    │       CurvatureCells.java
+    │       V2Bank.java
+    │
     ├───V3Cells
+    │       StereoscopicRangeCells.java
+    │       V3Bank.java
+    │
     └───V4Cells
+            GaussianFilter.java
+            ScaleMergeCells.java
+            SimpleShapeCells.java
+            V4Bank.java
 ```
 
 
