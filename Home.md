@@ -16,7 +16,7 @@
 
 * JMathIO : Required by JMathPlot
 
-* JPathPlot : Needed for visualizing some 2D and 3D plot
+* JMathPlot : Needed for visualizing some 2D and 3D plot
 
 # Installation
 
