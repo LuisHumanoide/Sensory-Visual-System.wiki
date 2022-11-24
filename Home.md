@@ -1,18 +1,22 @@
 # Installation and running the project
 # Requeriments
-•	Windows
+* Windows
 
-•	Java
+* Java
 
-•	Java SDK: The system needs to be run from the environment
+* Java SDK: The system needs to be run from the environment
 
-NetBeans: Version 13 is recommended
+* NetBeans: Version 13 is recommended
 
-OpenCV: The system uses a dll, the file is "opencv_java455.dll" and is in the root folder of the project. https://opencv.org/
+* OpenCV: The system uses a dll, the file is "opencv_java455.dll" and is in the root folder of the project. https://opencv.org/
 
-opencv-455.jar
+* opencv-455.jar
 
-kmiddle.jar: Middleware jar library.
+* kmiddle.jar: Middleware jar library.
+
+* JMathIO : Required by JMathPlot
+
+* JPathPlot : Needed for visualizing some 2D and 3D plot
 
 # Installation
 
