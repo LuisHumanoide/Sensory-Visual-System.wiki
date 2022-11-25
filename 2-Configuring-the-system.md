@@ -8,7 +8,7 @@ It is important to consider the sequence in which operations are performed on th
 
 # Configuration file
 
-In the same Tools panel, you can find the Configuration File button, which opens an XML file with settings for changing certain system configurations. The example XML configuration file is:
+In the same Tools panel, you can find the Configuration File button, which opens an XML file with settings for changing certain system configurations. The example XML configuration file (Is not showing completely) is:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -21,24 +21,9 @@ In the same Tools panel, you can find the Configuration File button, which opens
 	<!--ORIENTATIONS AND SIZE-->
 	<GaborOrientations>4</GaborOrientations>
 	<dimensions>200</dimensions>
-	<motionDimensions>70</motionDimensions>
-	<!--V4 COLOR-->
-	<NoConcentricCircles>10</NoConcentricCircles>
-	<NoRadialDivisions>10</NoRadialDivisions>
-	<NoHeightDivisions>10</NoHeightDivisions>
-	<!--MST RADIAL-->
-	<dxExpCont>4</dxExpCont>
-	<dtExpCont>1</dtExpCont>
-	<dxRotation>1</dxRotation>
-	<dtRotation>1</dtRotation>
-	<!--DEFAULT IMAGES OF THE FILTER EDITORS-->
-	<filterEditorImage>ConfigFiles/Paris.JPG</filterEditorImage>
-	<filterImageWidth>250</filterImageWidth>
-	<filterImageHeight>250</filterImageHeight>
-	<curvatureEditorImage>ConfigFiles/circles.JPG</curvatureEditorImage>
-	<curvatureImageWidth>200</curvatureImageWidth>
-	<curvatureImageHeight>200</curvatureImageHeight>
-</Configuration>
+.
+.
+.
 ```
 
 The fields in the XML file are described below:
@@ -55,17 +40,13 @@ The fields in the XML file are described below:
 
 •	**motionDimensions:** Dimensions for dorsal pathway processing, it is recommended that dimensions be less than _dimensions_.
 
-•	**V4 COLOR:** Settings for configuring the color labeling process in V4.
-
-•	**MST RADIAL:** Values for configuring radial motion detection in MST.
-
-•	**DEFAULT IMAGES OF THE FILTER EDITORS:** Settings for configuring the filter editing tools.
+There are more parameters, but they are mentioned in more detail in other sections.
 
 If the configuration file is modified, it is recommended to **close and restart the system.**
 
 # About the images
 
-The images accepted by the system must be in **jpg** extension. To save the images to be used in the program, the following folder needs to be accessed within the project:
+The images accepted by the system must be in **jpg** extension. To save the images from being used in the program, the following folder needs to be accessed within the project:
 
 _middlewareVision\images_
 
@@ -74,21 +55,21 @@ In such a folder, it is necessary to save the images in a specific folder or to 
 ## Saving sequences of images
 
 
-Image sequences allow to perform case studies with animations, the images in each folder are displayed in alphabetical order, so for an animation sequence, the images will have to have in their name a numerical order, for example:
+Image sequences allow to perform of case studies with animations; the images in each folder are displayed in alphabetical order, so for an animation sequence, the images will have to have in their name a numerical order, for example:
 
 ![image](https://user-images.githubusercontent.com/23487475/202977274-9ca749a9-8cb5-4ed2-80ab-8fe5e0769291.png)
 
-Animation programs generally have the option to save video sequences as JPG images where they assign incremental number names to them.
+Animation programs generally can save video sequences as JPG images where they assign incremental number names to them.
 
 ## Using stereo images
 
-The binocular images correspond to 2 image files, where in its name must include the keywords **Left** or **Right**. For example:
+The binocular images correspond to 2 image files, where in the name must include the keywords **Left** or **Right**. For example:
 
 ![image](https://user-images.githubusercontent.com/23487475/202977511-58fd6d69-d3c7-4e0c-8f5b-dac1577e7a9b.png)
 
 ## Drag and drop images
 
-In the system it is also possible to drag and drop images. The images should be dragged into the original image visualizer, making sure that the **stereo checkbox** is unchecked.
+In the system, it is also possible to drag and drop images. The images should be dragged into the original image visualizer, ensuring that the **stereo checkbox** is unchecked.
 
 # Setting the Gabor filters
 
@@ -96,7 +77,7 @@ Several types of Gabor filters can be used in the system to perform the edge det
 
 ![image](https://user-images.githubusercontent.com/23487475/202977738-bfd2aaf6-f8f8-4455-8568-fee740ea7a7f.png)
 
-The meaning of the colums of the table are described below:
+The meaning of the columns of the table are described below:
 
 •	**kSize:** This is the kernel size of the filter.
 
@@ -108,7 +89,7 @@ The meaning of the colums of the table are described below:
 
 •	**Psi(even):** It is helpful for setting the phase of the even filter; in the simple cells, one filter has psi=0, and the second has psi=the defined value by the user. The recommended value is 1.57.
 
-•	**Theta:** Rotation of the filter, it is recommend to keep it at 0.
+•	**Theta:** Rotation of the filter, it is recommended to keep it at 0.
 
 Once the list of configured filters is ready, it is very important to save it by pressing the **Save** button.
 
@@ -116,7 +97,7 @@ To understand better how the values of the table affect the shape of the Gabor f
 
 ## Editing the Gabor filters
 
-The Gabor filter editor allows to set the Gabor filter values and to observe its effect when convolving an image. Once we have selected a row of the table, we can click on Edit Filter and the following window will be displayed:
+The Gabor filter editor allows one to set the Gabor filter values and to observe its effect when convolving an image. Once we have selected a row of the table, we can click on Edit Filter and the following window will be displayed:
 
 ![image](https://user-images.githubusercontent.com/23487475/202978121-f0206ace-5467-4cbb-a69d-e490e5577774.png)
 
