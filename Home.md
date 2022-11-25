@@ -64,7 +64,7 @@ The project can be also run on IntelliJ, but it is necessary to do some addition
 
 * Open the project in IntelliJ and create a new project, only for entering the big window (Because this option is not available in the welcome dialog)
 
-* Go to **file** > **new** > **Project from existing sources**
+* Go to **File** > **New** > **Project from existing sources**
 
 * Choose the project folder, and continue with "create a project from existing resources"
 
