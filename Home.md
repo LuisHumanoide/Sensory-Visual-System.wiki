@@ -64,19 +64,19 @@ The project can be also run on IntelliJ, but it is necessary to do some addition
 
 * Open the project in IntelliJ and create a new project, only for entering the big window (Because this option is not available in the welcome dialog)
 
-* Go to *file* > *new* > *Project from existing sources*
+* Go to **file** > **new** > **Project from existing sources**
 
 * Choose the project folder, and continue with "create a project from existing resources"
 
 * There will be a small windows with the message _Ant build scripts found_ press *Add Ant build file*
 
-* Go to *Run* tab, go to *Edit configuration* ... and a window will be opened, add a new configuration that will be *Ant target*
+* Go to **Run** tab, go to **Edit configuration** ... and a window will be opened, add a new configuration that will be **Ant target**
 
-* In *target name* search the option *run* and accept.
+* In **target name** search the option **run** and accept.
 
-* Go to *Project Structure* and choose a *SDK*
+* Go to **Project Structure** and choose a **SDK**
 
-* Finally the project can run, go to the menu *Run* and choose the first option or _Shift+F10_
+* Finally the project can run, go to the menu **Run** and choose the first option or _Shift+F10_
 
 
 
