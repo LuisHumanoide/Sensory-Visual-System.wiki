@@ -8,7 +8,7 @@
 
 * NetBeans: Version 13 is recommended (It also can run on IntelliJ)
 
-* OpenCV: The system uses a dll; the file is "opencv_java455.dll" and is in the root folder of the project. https://opencv.org/
+* OpenCV: The system uses a dll; the file is "opencv_java455.dll"
 
 * opencv-455.jar
 
