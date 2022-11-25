@@ -193,7 +193,7 @@ Name_2.5.txt
 ```
 The OpenGaussianVisualizer buttons open the Gaussian viewer and editor, where values can be copied and pasted.
 
-## Plotting the Gaussians
+### Plotting the Gaussians
 
 The list of Gaussians can be visualized in a 2D and 3D plot; the default plot is 2D, and for viewing the 3D plot, the button **3D Plot** needs to be pressed.
 
