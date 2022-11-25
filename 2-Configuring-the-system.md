@@ -97,9 +97,9 @@ To understand better how the values of the table affect the shape of the Gabor f
 
 ## Editing the Gabor filters
 
-The Gabor filter editor allows one to set the Gabor filter values and to observe its effect when convolving an image. Once we have selected a row of the table, we can click on Edit Filter and the following window will be displayed:
+The Gabor filter editor allows one to set the Gabor filter values and to observe its effect when convolving an image, and also, a 3D plot of the Gabor filter is visualized. Once we have selected a row of the table, we can click on Edit Filter, and the following window will be displayed:
 
-![image](https://user-images.githubusercontent.com/23487475/202978121-f0206ace-5467-4cbb-a69d-e490e5577774.png)
+![image](https://user-images.githubusercontent.com/23487475/203921060-8a19c88c-3a82-46e4-9a77-a6b22c71b724.png)
 
 The values can be easily modified by positioning on a numeric field and pressing the **up** and **down** arrow keys. The filter value will be automatically modified, and the convolution will be performed automatically.
 
@@ -127,9 +127,11 @@ It is possible to configure the speeds at which the motion processing will be pe
 
 # Disparities list
 
+Binocular disparity refers to the difference in image location of an object seen by the left and right [eyes](https://en.wikipedia.org/wiki/Human_eye), resulting from the eyes’ horizontal separation ([parallax](https://en.wikipedia.org/wiki/Parallax)). 
+
 The following tool is useful for editing the absolute and relative disparity values.
 
-![image](https://user-images.githubusercontent.com/23487475/202981274-a0f7e9bd-1880-4d38-9c5a-ddd7b8ea1823.png)
+![image](https://user-images.githubusercontent.com/23487475/203921378-a6085136-2a16-4a07-a5e8-86617103416a.png)
 
 To configure **absolute disparities**:
 * The minimum value of the disparity must be set in the **From** field, which must be an integer (it can be positive or negative). 
@@ -145,7 +147,7 @@ The **relative disparities** are configured in the central part of the window. T
 
 This tool functions as a general editor of receptive fields, which are composed of a combination of Gaussians. 
 
-![image](https://user-images.githubusercontent.com/23487475/202996552-1799331a-9241-463f-a939-f7e14f64ddbf.png)
+![image](https://user-images.githubusercontent.com/23487475/203921712-7e8e54c0-c6fc-40e8-9fb8-d230d52224e2.png)
 
 The left side consists of:
 
@@ -190,6 +192,14 @@ Name_2.0.txt
 Name_2.5.txt
 ```
 The OpenGaussianVisualizer buttons open the Gaussian viewer and editor, where values can be copied and pasted.
+
+## Plotting the Gaussians
+
+The list of Gaussians can be visualized in a 2D and 3D plot; the default plot is 2D, and for viewing the 3D plot, the button **3D Plot** needs to be pressed.
+
+![image](https://user-images.githubusercontent.com/23487475/203922319-44961d0e-edf9-466a-ae3f-361610fe4d86.png)
+
+The 3D plot can show the Gaussians with different colors, that are the individual functions, and the summation of all Gaussians, shown in blue. Also, with the slider **Z AxisScale**, it is possible to increase or decrease the height of the Gaussian.
 
 ## Editing the Gaussians
 
