@@ -1,15 +1,32 @@
 # System Nodes
-The implementation is composed of the following nodes:
+The middleware part of the implementation is composed of the following nodes:
 
 **RETINA:**
+It is in charge of the transduction, this retina only includes the cones (A retina with rods is a future project)
 * _**RetinaProcess:**_ It is in charge of transduction, converting RGB images into activations of the LMS cones.
 * _**BasicMotion:**_ Perform motion detection by lighting difference, creating a binary matrix with the areas where there is movement or change.
 
 **LGN:**
-* _**LGNSimpleOpponentCells:**_ Convert LMS activations to DKL color space
+The Lateral Geniculate Nucleus is a relay center of information in the Thalamus, it also has cells that perform the simple opponent color processes from the information provided by the retina cones.
+* _**LGNSimpleOpponentCells:**_ Convert LMS activations to DKL color space. The DKL space is obtained by performing a difference of the activations of the cones where:
+![image](https://user-images.githubusercontent.com/23487475/203928628-5d001948-c647-4ce7-8f68-27128c6ab136.png)
+
+
+The *DKL* color space can be represented in a 3D space, as shown in the image
+
+![image](https://user-images.githubusercontent.com/23487475/203925539-3a12a1a5-1b26-483a-ab93-11f583b7512e.png)
+
+
 
 **V1:**
-* _**V1DoubleOpponent:**_ Performs the double opponent process on the DKL matrices, obtaining the D'K'L' matrices
+* _**V1DoubleOpponent:**_ Performs the double opponent process on the DKL matrices, obtaining the D'K'L' matrices. The double opponent performs a kind of difference of the activations D and K:
+
+   ![image](https://user-images.githubusercontent.com/23487475/203927018-6922fd2e-6b91-4ffd-83cf-143152c7bb6e.png)
+
+Where the activations D and K are convolved with filters 
+![image](https://user-images.githubusercontent.com/23487475/203927411-74e06e28-1697-4992-9c80-3da8850b89e5.png)
+ and ![image](https://user-images.githubusercontent.com/23487475/203927479-519d9fe6-b1ac-45fe-afca-fd5faf6deeb6.png)
+
 * _**V1SimpleCells:**_ Obtaining edges with specific orientations through convolutions with Gabor filters
 * _**V1ComplexCells:**_ Obtaining the spatial invariance of the edges
 * _**V1HyperComplex:**_ Obtaining the selectivity of edges with specific lengths
