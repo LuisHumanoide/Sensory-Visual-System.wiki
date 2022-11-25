@@ -26,7 +26,7 @@ First, it is necessary to go to the GitHub site, clone the project or download i
 
 https://github.com/LuisHumanoide/MiddlewareVision
 
-After that, the project must be opened in the NetBeans environment; it has not yet been tested if the project can be imported without problems in other environments. NetBeans can be found at:
+After that, is recommended to open the project in the NetBeans environment; it has not yet been tested if the project can be imported without problems in other environments. NetBeans can be found at:
 
 https://netbeans.apache.org/download/index.html
 
