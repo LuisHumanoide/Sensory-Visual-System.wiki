@@ -18,6 +18,8 @@
 
 * JMathPlot : Needed for visualizing some 2D and 3D plot
 
+The following libraries and the DLL can be found ➡️ [HERE](https://mega.nz/file/Mh5VwCpY#zP9hKJAW_d2BwO_uOiguj7wbhDDhzSvHsIn1hpjEXAg) ⬅️ 
+
 # Installation
 
 First, it is necessary to go to the GitHub site, clone the project or download it. The address at which the project is located is as follows:
