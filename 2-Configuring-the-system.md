@@ -157,21 +157,21 @@ The left side consists of:
 
 The central part consists of the list of values that make up the Gaussians. The Gaussians are the two dimensional version defined as:
 
-![image](https://user-images.githubusercontent.com/23487475/202996708-b6d5e26b-ecc2-458e-b12c-b658d94130f3.png)
+$$f\left(x,y\right)=Ae^{\left(-\left(\frac{\left(x-x_{0}\right)^{2}}{2\ \sigma_{x\ }^{2}}+\frac{\left(y-y_{0}\right)^{2}}{2\ \sigma_{y\ }^{2}}\right)\right)}$$
 
 The values of the tables are:
 
-* **rx** = is the x width of the gaussian, represent the value sigmaX.
+* **$\sigma_x$** = is the x width of the gaussian, represent the value sigmaX.
 
-* **ry** = is the y width, represents the value sigmaY.
+* **$\sigma_y$** = is the y width, represents the value sigmaY.
 
-* **x** = is the center in the x coordinate, represents x0.
+* **$x_0$** = is the center in the x coordinate, represents x0.
 
-* **y** = is the y center represents y0.
+* **$y_0$** = is the y center represents y0.
 
-* **Amp** = Is, the amplitude, represents A.
+* **$A$** = Is, the amplitude, represents A.
 
-* **angle** = Is the rotation angle of the Gaussian. When the Gaussian filter is generated, a rotation operation is then performed.
+* **$\theta$** = Is the rotation angle of the Gaussian. When the Gaussian filter is generated, a rotation operation is then performed.
 
 * **comb** = It is the label of the Gaussian, it is useful for simple form patches in V4, where V2 matrices have a key, and through that field, it is specified on which V2 matrix will be worked.
 
