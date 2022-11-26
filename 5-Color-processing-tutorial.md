@@ -37,22 +37,71 @@ The DKL color space can be represented in a 3D image:
 ![image](https://user-images.githubusercontent.com/23487475/204058586-a7645f4b-428c-41ae-b0fa-ab875b20db03.png)
 
 In the implementation, this operation is not a simple summation, a convolution is made in the LMS activation. There are two methods we can choose to perform the operation. 
+
 **Method 1** is to perform convolutions with normalized gaussian filters (Filter where the sum of all pixels is 1) and then summing using a proportion as follows.
 
-$D=\alpha_{LMM}(L*\sigma_1)-\beta_{LMM}(M*\sigma_2)$
+$D=\alpha_{LMM}(L * G( \sigma_1 ))-\beta_{LMM}(M * G( \sigma_2 ))$
 
-$K=\alpha_{SMLPM}(S*\sigma_1)-\beta_{SMLPM}(\gamma L + \delta M)$
+$K=\alpha_{SMLPM}(S*G( \sigma_1 ))-\beta_{SMLPM}(\gamma L + \delta M)$
 
-$L=\alpha_{LPM}(L*\sigma_1)+\beta_{LPM}(M*\sigma_2)$
+$L=\alpha_{LPM}(L * G(\sigma_1))+\beta_{LPM}(M * G(\sigma_2))$
 
 Where 
-$\sigma_{1}$
+$G(\sigma_{1})$
 and 
-$\sigma_{2}$
+$G(\sigma_{2})$
 are the normalized Gaussian filters.
 
-Method 2 is also performing convolutions but with non-normalized filters, and we are in charge of deciding whether to normalize or not the filters, this method is useful for becoming crazy and experimenting with weird values. 
+**Method 2** is also performing convolutions but with non-normalized filters, and we are in charge of deciding whether to normalize or not the filters, this method is useful for becoming crazy and experimenting with weird values. 
 
+### Setting values with Method 1
+
+The values of the Gaussian functions and the constants $\alpha$, $\beta$, $\gamma$ and $\delta$ can be settled in the _Configuration.xml_ file, in the part of _LGN CONFIG_
+
+```xml
+	<!--LGN CONFIG-->
+	<LGNMethod>1</LGNMethod>
+	<KERNEL_SIZE>3</KERNEL_SIZE>
+	<UPPER_KERNEL_SIGMA>0.25f</UPPER_KERNEL_SIGMA>
+	<LOWER_KERNEL_SIGMA>1.25f</LOWER_KERNEL_SIGMA>
+	<LMM_ALPHA>3.2f</LMM_ALPHA>
+	<LMM_BETA>3f</LMM_BETA>
+	<SMLPM_ALPHA>1.2f</SMLPM_ALPHA>
+	<SMLPM_BETA>1.4f</SMLPM_BETA>
+	<SMLPM_GAMMA>0.6f</SMLPM_GAMMA>
+	<SMLPM_DELTA>0.4f</SMLPM_DELTA>
+	<LPM_ALPHA>0.6f</LPM_ALPHA>
+	<LPM_BETA>0.4f</LPM_BETA>
+```
+The representation of the Gaussians used for the Simple Opponent process can be seen in the next image, where it shows the upper and lower kernel with their respective $\sigma$.
+
+![image](https://user-images.githubusercontent.com/23487475/204109041-97726f7f-d943-4b36-bae4-e6e506da5ceb.png)
+
+### Setting values with Method 2
+
+The second method consist in edit directly the Kernel filters with the Receptive Field List editor, for that it is needed to change in the configuration file the value of <LGNMethod> to 2, like this: 
+
+```xml
+<LGNMethod>2</LGNMethod>
+```
+
+Then, we can go to the _Receptive Field List_ tool and choose the folder _RFLGN_
+
+![image](https://user-images.githubusercontent.com/23487475/204109245-26aae26c-1770-4568-ac64-bc7872469434.png)
+
+In the editor, we can modify more parameters. However, the results can be messy because of the freedom of editing the Gaussian filters. It's important to specify the target of each filter; in the image, the target is specified in the columns _comb_; in this case, the first filter is acting over the L activations and the second on the M activations.
+
+In the case of the _S-(L+M)_ file, the target of the lower filter must be written as _LPM_.
+
+![image](https://user-images.githubusercontent.com/23487475/204109388-d495cde4-249f-4c8a-935e-7251574b2c5c.png)
+
+For editing the filter is better to Open the Gaussian Visualizer, for that we select the upper filter and we can click _Copy to visualizer_; then we need to activate the checkbox of _Gauss 2_. In the Receptive Field List, select the row of the lower filter and select the left button *copy*, and clock *paste* in the button of the second gaussian.
+
+You can adjust the parameters of the first and second gaussian. For normalizing the two filters, click the button *normalize* of each filter; the normalization will make that the summation of every pixel of the filter will be 1, and in the case of the difference of gaussian, it will be 0.
+
+![image](https://user-images.githubusercontent.com/23487475/204109703-9694869b-67d3-4c6d-b2ae-9f62f0af52a1.png)
+
+If you don to want to normalize the filters, it is also recommended that the summation of the filters will be 0, the effect of increasing the amplitude of the gaussian is an enhancement of the contrast. For that, you can press the button *Balance with 0*, and the summation of the two filters will be 0.
 
 
 
