@@ -115,7 +115,35 @@ If you don to want to normalize the filters, it is also recommended that the sum
 
 ![image](https://user-images.githubusercontent.com/23487475/204110066-56626c4c-f98b-4fb7-8d0b-e33677b908c3.png)
 
-The activations of the Simple Opponent Cells can be seen on the right side of the activations of the LMS cones of the retina, and also a label indicating wich activation is showing when you enter with the cursor to the image.
+The activations of the Simple Opponent Cells can be seen on the right side of the activations of the LMS cones of the retina, and also a label indicating which activation is showing when you enter with the cursor to the image.
+
+# V1 Double Opponent Cells
+The name of the java class that performs the process is _V1DoubleOpponent.java_
+
+The double opponent cells of V1 perform another opponent process similar to the one performed by the LGN. 
+
+This obtains the matrices D'K'L' from the matrices DKL coming from the LGN. The contention of these matrices is performed by the following operations:
+
+$D'=\alpha_D ( D * f_{D1})+\beta_D ( D * f_{D2})$
+
+$K'=\alpha_K ( K * f_{K1})+\beta_K ( K * f_{K2})$
+
+$L' = L$
+
+Where $\alpha$ and $\beta$ are constants, and $f_{D1},f_{D2},f_{K1},f_{K2}$ are the convolution filters. For a better understanding, the visualization of the operation can be observed below:
+
+![image](https://user-images.githubusercontent.com/23487475/204111578-a5706831-67c7-414c-8474-a035f77db272.png)
+
+## Configuring the parameters and filters
+
+The shape of the filters can be edited in the _Receptive Field List_ by selecting the folder _RFDO_ where there are two files: _OpponentD_ and _OpponentK_, and each file contains 4 Gaussians, for example, in the _OpponentD_ file, the $f_{D1}$ filter correspond of the composition of two filters which target (Settled in the column _comb_) is _D1_.
+
+![image](https://user-images.githubusercontent.com/23487475/204111532-6926cdb6-0df5-46b4-9881-43e8d3486619.png)
+
+The second filter $f_{D2}$ is the inverted filter $f_{D1}$; the summation of all the filters should be 0.
+
+
+
 
 
 
