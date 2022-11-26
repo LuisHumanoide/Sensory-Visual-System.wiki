@@ -142,6 +142,16 @@ The shape of the filters can be edited in the _Receptive Field List_ by selectin
 
 The second filter $f_{D2}$ is the inverted filter $f_{D1}$; the summation of all the filters should be 0.
 
+For setting the constant values $\alpha$ and $\beta$, we need to modify the values in the _Configuration.xml_ file
+
+```xml
+	<!--DOUBLE OPPONENT CONFIGURATION-->
+	<D_ALPHA>3f</D_ALPHA>
+	<D_BETA>3f</D_BETA>
+	<K_ALPHA>2f</K_ALPHA>
+	<K_BETA>2f</K_BETA>
+```
+
 
 
 
