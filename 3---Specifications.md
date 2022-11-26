@@ -10,7 +10,13 @@ It is in charge of the transduction, this retina only includes the cones (A reti
 The Lateral Geniculate Nucleus is a relay center of information in the Thalamus, it also has cells that perform the simple opponent color processes from the information provided by the retina cones.
 * _**LGNSimpleOpponentCells:**_ Convert LMS activations to DKL color space. The DKL space is obtained by performing a difference of the activations of the cones where:
 
-   ![image](https://user-images.githubusercontent.com/23487475/203928628-5d001948-c647-4ce7-8f68-27128c6ab136.png)
+
+   $D=L-M$
+
+   $K=S-(L+M)$
+
+   $L=L+M$
+
 
 
 
@@ -20,11 +26,11 @@ A module representing the V1 Visual Cortex, this cortex is mainly responsible fo
 
 * _**V1DoubleOpponent:**_ Performs the double opponent process on the DKL matrices, obtaining the D'K'L' matrices. The double opponent performs a kind of difference of the activations D and K:
 
-   ![image](https://user-images.githubusercontent.com/23487475/203927018-6922fd2e-6b91-4ffd-83cf-143152c7bb6e.png)
+     $D'=(\alpha_D D * f_1)  - (\beta_D D *f_2)$
 
-   Where the activations D and K are convolved with filters 
-![image](https://user-images.githubusercontent.com/23487475/203927411-74e06e28-1697-4992-9c80-3da8850b89e5.png)
- and ![image](https://user-images.githubusercontent.com/23487475/203927479-519d9fe6-b1ac-45fe-afca-fd5faf6deeb6.png)
+     $K'=(\alpha_k K * f_1)  - (\beta_k K *f_2)$
+
+   Where the activations D and K are convolved with filters $f_1$ and $f_2$, and $\alpha + \beta = 1$.
 
 * _**V1SimpleCells:**_ Obtaining edges with specific orientations through convolutions with Gabor filters. It performs the process for obtaining the activations of the cells selective to the stimulus in the middle of the receptive field and in the periphery.
 
