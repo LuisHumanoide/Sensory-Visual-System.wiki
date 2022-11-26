@@ -52,7 +52,15 @@ and
 $G(\sigma_{2})$
 are the normalized Gaussian filters.
 
-**Method 2** is also performing convolutions but with non-normalized filters, and we are in charge of deciding whether to normalize or not the filters, this method is useful for becoming crazy and experimenting with weird values. 
+**Method 2** is also performing convolutions but with non-normalized filters, and we are in charge of deciding whether to normalize or not the filters, this method is useful for becoming crazy and experimenting with weird values. In this method the operations are these: 
+
+$D=\(L * G_1)+(M * G_2)$
+
+$K=(S * G_3)+( ((L * G_5) + (M * G_6)) * G_4 )$
+
+$L=(L * G_5) + (M * G_6)$
+
+Where $G_1,...,G_6$ are non normalized Gaussian filters.
 
 ### Setting values with Method 1
 
@@ -102,6 +110,13 @@ You can adjust the parameters of the first and second gaussian. For normalizing 
 ![image](https://user-images.githubusercontent.com/23487475/204109703-9694869b-67d3-4c6d-b2ae-9f62f0af52a1.png)
 
 If you don to want to normalize the filters, it is also recommended that the summation of the filters will be 0, the effect of increasing the amplitude of the gaussian is an enhancement of the contrast. For that, you can press the button *Balance with 0*, and the summation of the two filters will be 0.
+
+### Visualizing activations from the Simple Opponent Cells
+
+![image](https://user-images.githubusercontent.com/23487475/204110066-56626c4c-f98b-4fb7-8d0b-e33677b908c3.png)
+
+The activations of the Simple Opponent Cells can be seen on the right side of the activations of the LMS cones of the retina, and also a label indicating wich activation is showing when you enter with the cursor to the image.
+
 
 
 
