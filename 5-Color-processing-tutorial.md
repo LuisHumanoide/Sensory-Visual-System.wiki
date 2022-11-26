@@ -152,6 +152,10 @@ For setting the constant values $\alpha$ and $\beta$, we need to modify the valu
 	<K_BETA>2f</K_BETA>
 ```
 
+The activations of the Double Opponent Cells can be seen to the right of the Simple Opponent Cells of the LGN:
+
+![image](https://user-images.githubusercontent.com/23487475/204111825-41c7c158-057d-4f27-bb85-c7e7354f112b.png)
+
 
 
 
