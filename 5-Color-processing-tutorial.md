@@ -156,6 +156,56 @@ The activations of the Double Opponent Cells can be seen to the right of the Sim
 
 ![image](https://user-images.githubusercontent.com/23487475/204111825-41c7c158-057d-4f27-bb85-c7e7354f112b.png)
 
+# V4Color
+## Color labels assignment
+
+In this stage, there is an assignment of color labels. The activations D', K,' and L' coming from the Double Opponent Cells can be represented in a cylinder where the horizontal axes represent the activations D',  K' and the vertical axis represent L' (corresponding to the luminance). The cylinder is divided into parts that correspond to the color labels, as shown in the next figure:
+
+![image](https://user-images.githubusercontent.com/23487475/204112092-73c1e43d-75ed-4ca7-9969-fde7f99ac036.png)
+
+Here a color label matrix is created where each element of that matrix contains 3 labels:
+
+```java
+int[] colorLabel = {getConcentricCircleLabel(D, K), getAngleLabel(D, K), getHeightLabel(L)};
+```
+
+_getConcentricCircleLabel(D, K)_ obtain the radius label, which represents the saturation; _getAngleLabel(D, K)_ obtains the angle in the cylinder, representing the hue, and _getHeightLabel(L)_ represents the luminance label.
+
+For visualizing the labels, it is used the HSB color space, where in this code is converted to that space:
+
+```java
+             float angle=(float) ((float)getAngleLabel(D, K)/(float)Config.NoRadialDivisions)-Config.HueShift;
+             float radial=(float) ((float)getConcentricCircleLabel(D, K)/(float)Config.NoConcentricCircles);
+             float h=(float) ((float)getHeightLabel(L)/(float)Config.NoHeightDivisions);
+                
+             Color color = Color.getHSBColor(angle,radial,h);
+```
+
+### Setting the parameters of the color labels
+
+The parameters of the color labels are settled in the file _Configuration.xml_
+
+```xml
+	<!--V4 COLOR-->
+	<HueShift>0.20f</HueShift>
+	<NoConcentricCircles>10</NoConcentricCircles>
+	<NoRadialDivisions>10</NoRadialDivisions>
+	<NoHeightDivisions>20</NoHeightDivisions>
+```
+
+Where `HueShift` is the shift in the angle
+
+### Visualizing the color labels
+
+The color labels can be viewed below the activations of the Double Opponent Cells:
+
+![image](https://user-images.githubusercontent.com/23487475/204112504-623f7a68-e265-41b2-8b8f-71ebb9e09a6e.png)
+
+
+
+
+
+
 
 
 
