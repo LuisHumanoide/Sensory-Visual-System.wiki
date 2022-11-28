@@ -31,4 +31,4 @@ The parameters to control in the editor are the following:
 
 * _Kernel angle_ : Is the rotation of the kernel *It also must be 0*.
 
-Is important to check that the *filter sum* should be 0. Once the filter is settled click in *Copy values* and paste in a row of the Gabor Bank List
+Is important to check that the **filter sum** should be 0. Once the filter is settled click in **Copy values** and paste in a row of the Gabor Bank List
