@@ -9,6 +9,11 @@ To achieve this behavior in computation, convolutions are performed with Gabor f
 
 ![image](https://user-images.githubusercontent.com/23487475/204190801-2f8c0aaf-3ca2-48b9-b769-460fbce0777e.png)
 
+For $n$ orientations, the system obtain $2n$ simple cell activation maps, $n$ maps for the filters with phase $\phi_1$ and another $n$ with the filter $\phi_2$:
+
+![image](https://user-images.githubusercontent.com/23487475/204207019-488fae67-6320-4fe5-b8f7-9753f0145ce6.png)
+
+
 ### Setting the Gabor filters
 
 To set the Gabor filters, it's needed to go to _Tools_ > _Gabor Bank List_ and we can create a list of different types of Gabor filters; To visualize the filter, we can press the button _Edit filter_, and this window will appear.
