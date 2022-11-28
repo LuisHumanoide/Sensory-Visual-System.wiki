@@ -122,9 +122,44 @@ The effect of the complex cell activations is smoothing in the border zones.
 
 ![image](https://user-images.githubusercontent.com/23487475/204209303-21ef8495-042e-4b5e-a656-ae9713f66730.png)
 
-Finally, the visualization of the Complex Cell activations are located at the right of the Simple Cells:
+Finally, the visualization of the Complex Cell activations is located at the right of the Simple Cells:
 
 ![image](https://user-images.githubusercontent.com/23487475/204211261-3b45c83e-9a09-4e70-b4b0-7a7842393a43.png)
+
+# V1 Hypercomplex Cells
+V1 Hypercomplex cells perform the selectivity to the border with a specific length
+
+![image](https://user-images.githubusercontent.com/23487475/204405085-e628a7f7-c5d9-41bf-8880-3b5b851b1347.png)
+
+For this, an end-stopped filter is used; this filter consists of two inhibitory regions and, in the middle, an excitatory region.
+
+![image](https://user-images.githubusercontent.com/23487475/204401835-d76eac68-a09b-4bbe-88cb-edbf75d1218a.png)
+
+The excitatory region is narrow because the convolution with that region keeps the activation of the previous stage almost the same.
+
+The process is performed with a convolution of the activations from the complex cells with the end-stopped filters, for that various end-stopped filters can be used for having selectivity to different lengths; at the end, the activations are merged to go to the next stage. 
+
+### Setting the filters
+
+The filters of hypercomplex cells can be edited in the _Receptive Field List_ program; for that, we need to choose the folder *RFV1HC*, where every filter corresponds to a file. The file _endstopped_ is an example that contains two inhibitory regions; for setting a filter with selectivity to borders of 20 pixels, we need to set the values of $y0$ to -10 and 10. 
+
+Formally for having the selectivity for borders with $d$ length, $y$ values should be $d/2$ and $-d/2$, but also we need to consider the values of $\sigma_x$ and $\sigma_y$, for that is helpful to see the plot.
+
+![image](https://user-images.githubusercontent.com/23487475/204402970-93a2c7ae-ea0a-42ea-bcf2-740a93dce4d3.png)
+
+We can generate more files with different names, however, is recommended to keep the files _endstopped_ and _base_.
+
+The _base_ file contains only the excitatory region; in that file, we can set the value of A, which indicates that the proportion of the activations of the complex cells will remain. In the case of the base filter, the recommended values of $\sigma$ are 0.1 because the value of A will represent the summation of the filter.
+
+![image](https://user-images.githubusercontent.com/23487475/204403538-800f139c-0c6d-4900-9e64-cb0897f1b220.png)
+
+The system can show different activations of the hypercomplex cells representing selectivity for different lengths:
+
+![image](https://user-images.githubusercontent.com/23487475/204404409-23eeb74a-afd2-40be-8e0b-a8d248c0708c.png)
+
+However, the setting of this filter can allow a lot of freedom, so it is important to keep the example files in case we want to recover the original values.
+
+
 
 
 
