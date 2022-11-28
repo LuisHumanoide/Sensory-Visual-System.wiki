@@ -99,7 +99,7 @@ To achieve this, the activations of each oriented simple cell of different phase
 
 The activation of the complex cells are
 
-$$cc_{\theta}=t(sc_{\theta,\phi_1}²+sc_{\theta,\phi_2}²)$$
+$cc_{\theta}=t(sc_{\theta,\phi_1}²+sc_{\theta,\phi_2}²)$
 
 Where $cc_{\theta}$ is the activations of the complex cells with orientation $\theta$, and $sc_{\theta,\phi_1}$, $sc_{\theta,\phi_2}$ are the activations of the simple cells.
 
