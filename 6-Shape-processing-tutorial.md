@@ -77,6 +77,41 @@ Finally, the activations of the simple cells are located at the right of the V1 
 
 ![image](https://user-images.githubusercontent.com/23487475/204203197-a2c29439-04aa-4907-9d56-169b310e2061.png)
 
+# V1 Complex Cells
+## Spatial invariance of edges
+
+The receptive fields of the complex cells of V1 are invariant to the position of edges, this means they will have a similar activation if an oriented bar is in the middle or not of the receptive field, as shown in the next figure:
+
+![image](https://user-images.githubusercontent.com/23487475/204207364-36bc4dd7-5568-4386-91b0-58f4c5eb6f5b.png)
+
+To achieve this, the activations of each oriented simple cell of different phase $\phi$ is squared and sum
+
+![image](https://user-images.githubusercontent.com/23487475/204208136-4160b3b7-0c3e-496a-9bee-a117da82b873.png)
+
+The activation of the complex cells are
+
+$$cc_{\theta}=t(sc_{\theta,\phi_1}²+sc_{\theta,\phi_2}²)$$
+
+Where $cc_{\theta}$ is the activations of the complex cells with orientation $\theta$, and $sc_{\theta,\phi_1}$, $sc_{\theta,\phi_2}$ are the activations of the simple cells.
+
+The portion of code that performs this process is located in _V1ComplexCells.java_ 
+
+```java
+    public void energyProcess(int x1, int x2) {
+        int x = CC[x1][x2].Cells.length;
+        for (int i = 0; i < x; i++) {
+            CC[x1][x2].Cells[i].mat = Functions.sumPowProcess(CC[x1][x2].simpleCells.Even[i].mat, 
+                    CC[x1][x2].simpleCells.Odd[i].mat, 2);
+        }
+    }
+```
+
+Where `sumPowProcess` function squares the inputs, and then it performs the sum.
+
+The effect of the complex cell activations is smoothing in the border zones
+
+![image](https://user-images.githubusercontent.com/23487475/204209303-21ef8495-042e-4b5e-a656-ae9713f66730.png)
+
 
 
 
