@@ -37,7 +37,7 @@ Using different Gabor filters with different frequencies helps to detect orienta
 
 ![image](https://user-images.githubusercontent.com/23487475/204202432-c10c0644-eea5-4ab9-949d-f8ff7af559d9.png)
 
-The portion of the code in charge of making the convolutions is located in the class _V1SimpleCells.java_ where the filters are loaded into the Simple cells. This call the convolution for each orientation:
+The portion of the code in charge of making the convolutions is located in the class _V1SimpleCells.java_ where the filters are loaded into the Simple cells. This call the convolution for each orientation, where `x1` is the index of the Gabor filter type, `x2` is the index of the eye, `src` is the source image:
 
 ```java
     void convolve(int x1, int x2, Mat src) {
@@ -65,7 +65,6 @@ and the function _filterV1_ is the following. It performs a convolution between 
         //Aplying a threshold, where thresh<=x<=1
         Imgproc.threshold(filt, filt, thresh, 1, Imgproc.THRESH_TOZERO);
         return filt;
-    }
     }
 ```
 
