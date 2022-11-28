@@ -25,7 +25,7 @@ The parameters to control in the editor are the following:
 
 * $\gamma$ : Controls the length and height proportion or the ellipticity
 
-* $\phi$ : Is the phase of the filter, this value will be used for assigning the filters with $$\phi_2$$, because all filters with phase $$\phi_1$$ are settled to 0.
+* $\phi$ : Is the phase of the filter, this value will be used for assigning the filters with $\phi_2$, because all filters with phase $\phi_1$ are settled to 0.
 
 * $\theta$ : Is the angle of the filter, note: *The value must be 0 because the filter will be rotated automatically in the detection of borders*.
 
