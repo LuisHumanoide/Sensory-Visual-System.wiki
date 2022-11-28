@@ -22,7 +22,10 @@ B
 
 The LMS activations can be viewed in the left part of the visualizer, where the images are in grayscale, because the matrices are of one channel:
 
-![image](https://user-images.githubusercontent.com/23487475/204058039-e4b26431-2fdb-4475-b164-751cbb8c4ee6.png)
+<p align="center">
+<img src="https://user-images.githubusercontent.com/23487475/204058039-e4b26431-2fdb-4475-b164-751cbb8c4ee6.png" width="600"/>
+</p>
+
 
 # Lateral Geniculate Nucleus 
 ## LGNSimpleOponnentCells
@@ -34,7 +37,10 @@ In this stage, LMS activations are converted into the DKL color space. Where the
 
 The DKL color space can be represented in a 3D image:
 
-![image](https://user-images.githubusercontent.com/23487475/204058586-a7645f4b-428c-41ae-b0fa-ab875b20db03.png)
+<p align="left">
+<img src="https://user-images.githubusercontent.com/23487475/204058586-a7645f4b-428c-41ae-b0fa-ab875b20db03.png" width="400"/>
+</p>
+
 
 In the implementation, this operation is not a simple summation, a convolution is made in the LMS activation. There are two methods we can choose to perform the operation. 
 
