@@ -39,6 +39,12 @@ The parameters to control in the editor are the following:
 Is important to check that the **filter sum** should be 0. Once the filter is settled, click on **Copy values** and paste it into a row of the Gabor Bank List. And finally is important to *save* the list.
 
 Using different Gabor filters with different frequencies helps to detect orientations with different levels of detail. Filter with higher frequencies detects borders with higher details, and borders with lower frequencies detect coarse details, as shown in the next figure, where the activation maps are divided by orientations.
+![image](https://user-images.githubusercontent.com/23487475/204210599-170cd480-4d22-4e6c-8131-a271bcf38625.png)
+
+
+
+
+
 
 ![image](https://user-images.githubusercontent.com/23487475/204202432-c10c0644-eea5-4ab9-949d-f8ff7af559d9.png)
 
@@ -80,11 +86,13 @@ Finally, the activations of the simple cells are located at the right of the V1 
 # V1 Complex Cells
 ## Spatial invariance of edges
 
+There is nothing to configure in this stage, but anyways, there is an explanation of how the process works:
+
 The receptive fields of the complex cells of V1 are invariant to the position of edges, this means they will have a similar activation if an oriented bar is in the middle or not of the receptive field, as shown in the next figure:
 
 ![image](https://user-images.githubusercontent.com/23487475/204207364-36bc4dd7-5568-4386-91b0-58f4c5eb6f5b.png)
 
-To achieve this, the activations of each oriented simple cell of different phase $\phi$ is squared and sum
+To achieve this, the activations of each oriented simple cell of different phases $\phi$ are squared and summed.
 
 ![image](https://user-images.githubusercontent.com/23487475/204208136-4160b3b7-0c3e-496a-9bee-a117da82b873.png)
 
@@ -108,9 +116,14 @@ The portion of code that performs this process is located in _V1ComplexCells.jav
 
 Where `sumPowProcess` function squares the inputs, and then it performs the sum.
 
-The effect of the complex cell activations is smoothing in the border zones
+The effect of the complex cell activations is smoothing in the border zones.
 
 ![image](https://user-images.githubusercontent.com/23487475/204209303-21ef8495-042e-4b5e-a656-ae9713f66730.png)
+
+Finally, the visualization of the Complex Cell activations are located at the right of the Simple Cells:
+
+![image](https://user-images.githubusercontent.com/23487475/204211261-3b45c83e-9a09-4e70-b4b0-7a7842393a43.png)
+
 
 
 
