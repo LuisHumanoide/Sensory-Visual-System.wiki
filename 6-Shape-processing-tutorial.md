@@ -1,8 +1,34 @@
 # V1 Simple Cells
-### Selectivity to borders with specific orientations
+## Selectivity to borders with specific orientations
 
 The simple cells of V1 are selective to the borders with specific orientations
 
 ![image](https://user-images.githubusercontent.com/23487475/204123713-facf85d7-d075-4f63-ba21-b79efe48dbd5.png)
 
-To achieve this behavior in computation, convolutions are performed with Gabor filters for each orientation. It's relevant to mention that we obtain 2 types of simple cells here, those which have a receptive field with excitatory zones in the middle and those which have an excitatory zones in the periphery
+To achieve this behavior in computation, convolutions are performed with Gabor filters for each orientation. It's relevant to mention that we obtain 2 types of simple cells here, those which have a receptive field with excitatory zones in the middle and those which have an excitatory zones in the periphery.
+
+![image](https://user-images.githubusercontent.com/23487475/204190801-2f8c0aaf-3ca2-48b9-b769-460fbce0777e.png)
+
+### Setting the Gabor filters
+
+For setting the Gabor filters, it's needed to go to _Tools_ > _Gabor Bank List_ and we can create a list of different types of Gabor filters, for visualizing the filter, we can press the button _Edit filter_, and this window will appear
+
+![image](https://user-images.githubusercontent.com/23487475/204191522-e238ad4d-e66a-46ee-ab64-8da9312aa53f.png)
+
+The parameters to control in the editor are the following:
+
+* _Kernel Size_ : Is the dimensions of the filter, the dimensions are in a 1:1 proportion.
+
+* $$\sigma$$ : Represents the length of the filter
+
+* $$\lambda$$ : Is the wavelength of the filter
+
+* $$\gamma$ : Controls the length and height proportion or the ellipticity
+
+* $$\phi$$ : Is the phase of the filter, this value will be used for assigning the filters with $$\phi_2$$, because all filters with phase $$\phi_1$$ are settled to 0.
+
+* $$\theta$$ : Is the angle of the filter, note: *The value must be 0 because the filter will be rotated automatically in the detection of borders*.
+
+* _Kernel angle_ : Is the rotation of the kernel *It also must be 0*.
+
+Is important to check that the *filter sum* should be 0. Once the filter is settled click in *Copy values* and paste in a row of the Gabor Bank List
