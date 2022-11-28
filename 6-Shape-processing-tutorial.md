@@ -11,7 +11,8 @@ To achieve this behavior in computation, convolutions are performed with Gabor f
 
 For $n$ orientations, the system obtain $2n$ simple cell activation maps, $n$ maps for the filters with phase $\phi_1$ and another $n$ with the filter $\phi_2$:
 
-![image](https://user-images.githubusercontent.com/23487475/204207019-488fae67-6320-4fe5-b8f7-9753f0145ce6.png)
+<img src="https://user-images.githubusercontent.com/23487475/204207019-488fae67-6320-4fe5-b8f7-9753f0145ce6.png" width="300"/>
+
 
 
 ### Setting the Gabor filters
