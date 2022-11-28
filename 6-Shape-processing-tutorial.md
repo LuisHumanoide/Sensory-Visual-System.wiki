@@ -37,7 +37,39 @@ Using different Gabor filters with different frequencies helps to detect orienta
 
 ![image](https://user-images.githubusercontent.com/23487475/204202432-c10c0644-eea5-4ab9-949d-f8ff7af559d9.png)
 
-Finally the activations of the simple cells are located at the right of the V1 Double Opponent activations
+The portion of the code in charge of making the convolutions is located in the class _V1SimpleCells.java_ where the filters are loaded into the Simple cells. This call the convolution for each orientation:
+
+```java
+    void convolve(int x1, int x2, Mat src) {
+        for (int i = 0; i < Config.gaborOrientations; i++) {
+            V1Bank.SC[x1][x2].Even[i].mat = filterV1(src, V1Bank.SC[x1][x2].evenFilter[i], 0.2);
+            V1Bank.SC[x1][x2].Odd[i].mat = filterV1(src, V1Bank.SC[x1][x2].oddFilter[i], 0.2);
+        }
+    }
+```
+
+and the function _filterV1_ is the following. It performs a convolution between `img` and `filter`, then the values are divided by `max` for keeping the activations under than 1 and finally a threshold is applied where `thresh` is the threshold value.
+
+```java
+    Mat filterV1(Mat img, Mat filter, double thresh) {
+        //initialize the filter Matrix
+        Mat filt = Mat.zeros(img.rows(), img.cols(), CvType.CV_32FC1);
+        img.convertTo(img.clone(), CV_32F);
+        //perform the convolution
+        Imgproc.filter2D(img, filt, CV_32F, filter);
+        //Block for keeping the activations under than 1
+        double max = Core.minMaxLoc(filt).maxVal;
+        if (max > 1) {
+            Core.divide(filt, Scalar.all(max), filt);
+        }
+        //Aplying a threshold, where thresh<=x<=1
+        Imgproc.threshold(filt, filt, thresh, 1, Imgproc.THRESH_TOZERO);
+        return filt;
+    }
+    }
+```
+
+Finally, the activations of the simple cells are located at the right of the V1 Double Opponent activations.
 
 ![image](https://user-images.githubusercontent.com/23487475/204203197-a2c29439-04aa-4907-9d56-169b310e2061.png)
 
