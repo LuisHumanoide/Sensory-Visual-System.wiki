@@ -37,5 +37,10 @@ Using different Gabor filters with different frequencies helps to detect orienta
 
 ![image](https://user-images.githubusercontent.com/23487475/204202432-c10c0644-eea5-4ab9-949d-f8ff7af559d9.png)
 
+Finally the activations of the simple cells are located at the right of the V1 Double Opponent activations
+
+![image](https://user-images.githubusercontent.com/23487475/204203197-a2c29439-04aa-4907-9d56-169b310e2061.png)
+
+
 
 
