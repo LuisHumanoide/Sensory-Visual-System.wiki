@@ -34,8 +34,13 @@ A module representing the V1 Visual Cortex, this cortex is mainly responsible fo
 
 * _**V1SimpleCells:**_ Obtaining edges with specific orientations through convolutions with Gabor filters. It performs the process for obtaining the activations of the cells selective to the stimulus in the middle of the receptive field and in the periphery.
 
-   ![image](https://user-images.githubusercontent.com/23487475/203929892-50a2b507-32fd-47c3-8e43-41350433e7eb.png)
-![image](https://user-images.githubusercontent.com/23487475/203929977-0f2b01ce-e29d-4804-97c6-b2d83a01a417.png) ⬅️ Receptive fields that are selective to the oriented stimuli in the center (first image) and periphery (second).
+
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/23487475/203929892-50a2b507-32fd-47c3-8e43-41350433e7eb.png" width="50"/>
+<img src="https://user-images.githubusercontent.com/23487475/203929977-0f2b01ce-e29d-4804-97c6-b2d83a01a417.png" width="53"/><br>
+ Receptive fields that are selective to the oriented stimuli in the center (first image) and periphery (second)
+</p>
 
 * _**V1ComplexCells:**_ Obtaining the spatial invariance of the edges, the spatial invariance means that the receptive field is selective to the oriented stimuli regardless of is in the center or the periphery.
 * _**V1HyperComplex:**_ Obtaining the selectivity of edges with specific lengths, where the activations of the complex cells are convolved by a filter with two inhibitory flanks.
