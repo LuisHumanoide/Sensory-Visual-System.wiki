@@ -19,15 +19,15 @@ The parameters to control in the editor are the following:
 
 * _Kernel Size_ : Is the dimensions of the filter, the dimensions are in a 1:1 proportion.
 
-* $$\sigma$$ : Represents the length of the filter
+* $\sigma$ : Represents the length of the filter
 
-* $$\lambda$$ : Is the wavelength of the filter
+* $\lambda$ : Is the wavelength of the filter
 
-* $$\gamma$ : Controls the length and height proportion or the ellipticity
+* $\gamma$ : Controls the length and height proportion or the ellipticity
 
-* $$\phi$$ : Is the phase of the filter, this value will be used for assigning the filters with $$\phi_2$$, because all filters with phase $$\phi_1$$ are settled to 0.
+* $\phi$ : Is the phase of the filter, this value will be used for assigning the filters with $$\phi_2$$, because all filters with phase $$\phi_1$$ are settled to 0.
 
-* $$\theta$$ : Is the angle of the filter, note: *The value must be 0 because the filter will be rotated automatically in the detection of borders*.
+* $\theta$ : Is the angle of the filter, note: *The value must be 0 because the filter will be rotated automatically in the detection of borders*.
 
 * _Kernel angle_ : Is the rotation of the kernel *It also must be 0*.
 
