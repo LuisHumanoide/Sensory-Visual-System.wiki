@@ -39,14 +39,15 @@ The parameters to control in the editor are the following:
 Is important to check that the **filter sum** should be 0. Once the filter is settled, click on **Copy values** and paste it into a row of the Gabor Bank List. And finally is important to *save* the list.
 
 Using different Gabor filters with different frequencies helps to detect orientations with different levels of detail. Filter with higher frequencies detects borders with higher details, and borders with lower frequencies detect coarse details, as shown in the next figure, where the activation maps are divided by orientations.
-![image](https://user-images.githubusercontent.com/23487475/204210599-170cd480-4d22-4e6c-8131-a271bcf38625.png)
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/23487475/204210599-170cd480-4d22-4e6c-8131-a271bcf38625.png" width="400"/>
+</p>
+<p align="center">
+<img src="https://user-images.githubusercontent.com/23487475/204202432-c10c0644-eea5-4ab9-949d-f8ff7af559d9.png" width="800"/>
+</p>
 
 
-
-
-
-
-![image](https://user-images.githubusercontent.com/23487475/204202432-c10c0644-eea5-4ab9-949d-f8ff7af559d9.png)
 
 The portion of the code in charge of making the convolutions is located in the class _V1SimpleCells.java_ where the filters are loaded into the Simple cells. This call the convolution for each orientation, where `x1` is the index of the Gabor filter type, `x2` is the index of the eye, `src` is the source image:
 
