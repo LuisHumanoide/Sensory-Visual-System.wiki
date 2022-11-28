@@ -33,7 +33,9 @@ The parameters to control in the editor are the following:
 
 Is important to check that the **filter sum** should be 0. Once the filter is settled, click on **Copy values** and paste it into a row of the Gabor Bank List. And finally is important to *save* the list.
 
-![image](https://user-images.githubusercontent.com/23487475/204202007-cc6381e0-fb3b-4cf9-8756-00f78714e210.png)
+Using different Gabor filters with different frequencies helps to detect orientations with different levels of detail. Filter with higher frequencies detects borders with higher details, and borders with lower frequencies detect coarse details, as shown in the next figure, where the activation maps are divided by orientations.
+
+![image](https://user-images.githubusercontent.com/23487475/204202432-c10c0644-eea5-4ab9-949d-f8ff7af559d9.png)
 
 
 
