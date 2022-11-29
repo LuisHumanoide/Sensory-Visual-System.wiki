@@ -205,14 +205,14 @@ The 3D plot can show the Gaussians with different colors, that are the individua
 
 Gaussian components can be edited in this tool. It is useful to configure the parameters in an intuitive way, besides having functions to normalize values.
 
-![image](https://user-images.githubusercontent.com/23487475/203003061-221043fe-1408-47b9-b3a5-c892d8ca9424.png)
+![image](https://user-images.githubusercontent.com/23487475/204627060-3b8091df-7a51-4790-b917-5a09ca1a44cd.png)
 
 The **normalize** button is used so that the sum of the Gaussian filter is 1, since when the Gaussian values are modified and the sum is greater than 1 there is a brightness saturation. The normalize button updates the value of A.
 
 The **copy** button is used to copy the Gaussian values and paste them into the list of Gaussian filters. Just like the paste button, paste the values from the list of gaussians. Just like the **paste** button, paste the values from the list of gaussians **Copy/Paste for the visualizer**.
 A second gaussian can be activated in the editor, useful for testing with gaussian difference filters.
 
-![image](https://user-images.githubusercontent.com/23487475/203003225-46013dda-d2da-47d8-b061-20b13d8710a9.png)
+![image](https://user-images.githubusercontent.com/23487475/204627903-3c8c9969-683e-4464-aea1-af0266d7b38b.png)
 
 •	**Balance in 0** is helpful for the sum of the two filters to be 0, useful for work with difference of Gaussians.
 
@@ -229,7 +229,7 @@ Finally, in other sections of the documentation, the steps for creating the rece
 
 The curvature editor allows the creation of files for the realization of the curvature detection process. These filters consist of a series of Gabor filters positioned on a curved radius, the display is as follows:
 
-![image](https://user-images.githubusercontent.com/23487475/203188888-95806f91-40d5-41c7-95dd-129cd92fc1fa.png)
+![image](https://user-images.githubusercontent.com/23487475/204628744-326b71e7-bf36-4f27-9919-bbd79d4073b5.png)
 
 The Gabor Filter fields are the parameters of the Gabor filters that are positioned on a curved radius. 
 The Curvature parameters are:
