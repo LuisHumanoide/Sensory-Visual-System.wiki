@@ -159,7 +159,7 @@ The system can show different activations of the hypercomplex cells representing
 
 However, the setting of this filter can allow a lot of freedom, so it is important to keep the example files in case we want to recover the original values.
 
-
+### More content coming soon...
 
 
 
