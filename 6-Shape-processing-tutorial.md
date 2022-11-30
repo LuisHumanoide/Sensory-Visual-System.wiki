@@ -225,6 +225,12 @@ Where the activation function in the code is:
     }
 ```
 
+## Setting the filter template
+
+The template for setting the convolution for performing the process can be edited in the _Receptive Field List_ by choosing the folder **RFV2**.
+
+The template is composed by two gaussian filters, the gaussian filter with negative value of A is for make more sharp the activations. Is important to keep the angle of the filter unmodified, because the system will rotate the filter automatically.
+
 
 
 
