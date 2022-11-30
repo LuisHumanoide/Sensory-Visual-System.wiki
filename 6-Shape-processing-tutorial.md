@@ -159,7 +159,71 @@ The system can show different activations of the hypercomplex cells representing
 
 However, the setting of this filter can allow a lot of freedom, so it is important to keep the example files in case we want to recover the original values.
 
-### More content coming soon...
+### Visualizing the Hypercomplex Cells
+
+![image](https://user-images.githubusercontent.com/23487475/204921115-26531276-ac36-4e0f-8eb6-a7f01ced883c.png)
+
+The Hypercomplex cells images are located at the right of the Complex Cells activations; the _summation of hypercomplex cells_ is the merge of every hypercomplex cell bank. 
+
+### V2 Angular Cells
+
+## Selectivity to corners with specific angles
+
+The selectivity of corners with specific angles is performed by joining the orientation maps from V1:
+
+![image](https://user-images.githubusercontent.com/23487475/204922654-d28da556-7469-4da0-b7ea-263c96bc14de.png)
+
+Two images from V1 are convolved with filters indicating the direction of the border (Because each border has two directions):
+
+![image](https://user-images.githubusercontent.com/23487475/204923529-dcbd1362-32c5-470e-b2d7-3168cff288ad.png)
+
+and then the result is passed through an activation function. The activation function is defined as:
+
+$$f(M_1, M_2)=\left(M_1 \circ M_2\right)\cdot \frac{\left(\frac{2}{l}+M_1+M_2\right)\left(l+1\right)}{2l\cdot \left(\frac{1}{l^2}+\frac{1}{l}\left(M_1+M_2\right)+\left(M_1 \circ M_2\right)\right)}$$
+
+Where $M_1$ and $M_2$ are the convolved matrices from V1 with the filter shown previously, and $l$ is a value that sets the shape of the function. When &l=1$, the function is similar to the multiplication of the values, and when $l$ is big, the behavior is like the sum of the activations.
+
+The part of the code in _V2AngularCells_ that call the angular activation function is:
+
+```java
+for (int j = 0; j < Config.gaborOrientations * 2; j++) {
+                V2Bank.AC[x1][x2].Cells[i][j].mat = angularActivation(filtered[j], filtered[(i + j + 1) % (Config.gaborOrientations * 2)], l3);
+```
+
+Where the activation function in the code is:
+
+```java
+  public Mat angularActivation(Mat M1, Mat M2, double l) {
+        Mat dst = new Mat();
+        Mat vlvr = new Mat();
+        Mat vlpvr = new Mat();
+        Mat num = new Mat();
+        Mat den = new Mat();
+        Mat h = new Mat();
+
+        Scalar dl3 = new Scalar((double) 1 / l);
+        Scalar d2l3 = new Scalar((double) 2 / l);
+        Scalar dl3_2 = new Scalar((double) 1 / (l * l));
+
+        Core.multiply(M1, M2, vlvr);
+
+        Core.add(M1, M2, vlpvr);
+        Core.add(vlpvr, d2l3, num);
+
+        Core.multiply(vlpvr, dl3, den);
+
+        Core.add(den, vlpvr, den);
+        Core.add(den, dl3_2, den);
+
+        Core.divide(num, den, h);
+
+        Core.multiply(vlvr, h, dst);
+
+        Imgproc.threshold(dst, dst, 1, 0, Imgproc.THRESH_TRUNC);
+
+        return dst;
+    }
+```
 
 
 
