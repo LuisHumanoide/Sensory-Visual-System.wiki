@@ -165,7 +165,7 @@ However, the setting of this filter can allow a lot of freedom, so it is importa
 
 The Hypercomplex cells images are located at the right of the Complex Cells activations; the _summation of hypercomplex cells_ is the merge of every hypercomplex cell bank. 
 
-### V2 Angular Cells
+# V2 Angular Cells
 
 ## Selectivity to corners with specific angles
 
