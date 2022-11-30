@@ -181,7 +181,7 @@ and then the result is passed through an activation function. The activation fun
 
 $$f(M_1, M_2)=\left(M_1 \circ M_2\right)\cdot \frac{\left(\frac{2}{l}+M_1+M_2\right)\left(l+1\right)}{2l\cdot \left(\frac{1}{l^2}+\frac{1}{l}\left(M_1+M_2\right)+\left(M_1 \circ M_2\right)\right)}$$
 
-Where $M_1$ and $M_2$ are the convolved matrices from V1 with the filter shown previously, and $l$ is a value that sets the shape of the function. When &l=1$, the function is similar to the multiplication of the values, and when $l$ is big, the behavior is like the sum of the activations.
+Where $M_1$ and $M_2$ are the convolved matrices from V1 with the filter shown previously, and $l$ is a value that sets the shape of the function. When $l=1$, the function is similar to the multiplication of the values, and when $l$ is big, the behavior is like the sum of the activations.
 
 The part of the code in _V2AngularCells_ that call the angular activation function is:
 
