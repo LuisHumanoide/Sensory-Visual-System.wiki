@@ -282,6 +282,41 @@ Finally, the place of the V2 Angular activations is right to the V1 Hypercomplex
 
 <img src="https://user-images.githubusercontent.com/23487475/204969327-623b0155-69aa-4fc8-8522-9a9df529440e.png" width=30%/>
 
+# V2 Curvature Cells
+
+To perform the selectivity to specific curvatures, the model consists of several Gabor filters located in a radial path as shown in the image:
+
+![image](https://user-images.githubusercontent.com/23487475/204977659-bd64a96b-5f4a-4894-833e-3308d9c146c0.png)
+
+Where the activation is proportional to the multiplication of a matrix from V1 convolved with each Gabor filter:
+
+$$ C_{R,\theta}= (M*G_{R,\theta}) \circ (M*G_{R,\theta +\Delta\theta}) \circ (M*G_{R,\theta - \Delta\theta}) \circ (M*G_{R,\theta + 2\Delta\theta}) \circ (M*G_{R,\theta - 2\Delta\theta}) ... $$
+
+For generating the curvature filters, we need to use the _Curvature editor_, but before that, we need to configure some of the `<curvatureImageHeight>` and `<curvatureImageWidth>` values in _Configuration.xml_ and set as the same as `<dimensions>`; this is to have a good reference for setting the curvature radius and using it in the system:
+
+```xml
+	<curvatureEditorImage>ConfigFiles/circles.JPG</curvatureEditorImage>
+	<curvatureImageWidth>200</curvatureImageWidth>
+	<curvatureImageHeight>200</curvatureImageHeight>
+```
+
+![image](https://user-images.githubusercontent.com/23487475/204979726-949752ef-9bb5-442b-9fec-8cec62dae9ef.png)
+
+The parameters were explained in the section of _Configuration_ of the wiki. However, it is shown how some parameters affect the result.
+
+#### Number of filters
+
+In the editor, we can choose a file or create one; when the filter is selected with the button **generate**, we can see the result of the process. The number of filters affects the precision of the result; with more number of filters, the precision is more (This means less tolerance to errors), but the process is slower:
+
+![image](https://user-images.githubusercontent.com/23487475/204981464-55434aee-44a3-4950-b8c4-0d034bba0ff9.png)
+
+The value $\Delta \theta$ affects the tolerance of the circularity; it means if the value is higher, it will be selective to the shape that covers the circumference, and if the value is lower, it will be selective to small portions of curvature. 
+
+![image](https://user-images.githubusercontent.com/23487475/204983316-d7a2c5b4-d744-4c84-80b7-30837bd1c1f6.png)
+
+The activation level or brightness can be controlled with the parameter **mul_factor**. And finally, we can save the filter, is recommended to include in the name the radius of the filter.
+
+
 
 
 
