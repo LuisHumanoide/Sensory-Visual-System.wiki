@@ -318,6 +318,11 @@ The value $\Delta \theta$ affects the tolerance of the circularity; it means if 
 
 The activation level or brightness can be controlled with the parameter **mul_factor**. And finally, we can save the filter, is recommended to include in the name the radius of the filter.
 
+However, at the time of visualizing in the program, we need to make adjustments in the editor because it takes the combined activations of V1, so depending on the stimuli, the main adjustments are related to the Gabor filters and the multiplication factor. That process takes some time, so in the future, this module needs to be improved.
+
+![image](https://user-images.githubusercontent.com/23487475/204993315-3177e61b-9f4f-4c83-bff3-91ad0e2e357d.png)
+
+
 
 
 
