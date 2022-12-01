@@ -229,7 +229,7 @@ Where the activation function in the code is:
     }
 ```
 
-## Setting the filter template
+### Setting the filter template
 
 The template for setting the convolution for performing the process can be edited in the _Receptive Field List_ by choosing the folder **RFV2**.
 
@@ -246,7 +246,7 @@ In the next image, there is another set of filters, the first experiment shows a
 
 ![image](https://user-images.githubusercontent.com/23487475/204966476-b3769746-ca64-4702-b7d3-0049a16121d5.png)
 
-## Visualizing the activations
+### Visualizing the activations
 
 In the case of setting the system for 4 orientations, the activations are shown by groups of activations of 45,90,135 and 180 degrees; for that, all the matrices with a certain aperture are merged into one matrix, this code in _V2AngularCells.java_ performs the merge process
 
@@ -309,6 +309,8 @@ The parameters were explained in the section of _Configuration_ of the wiki. How
 In the editor, we can choose a file or create one; when the filter is selected with the button **generate**, we can see the result of the process. The number of filters affects the precision of the result; with more number of filters, the precision is more (This means less tolerance to errors), but the process is slower:
 
 ![image](https://user-images.githubusercontent.com/23487475/204981464-55434aee-44a3-4950-b8c4-0d034bba0ff9.png)
+
+#### Angle offset $\Delta \theta$
 
 The value $\Delta \theta$ affects the tolerance of the circularity; it means if the value is higher, it will be selective to the shape that covers the circumference, and if the value is lower, it will be selective to small portions of curvature. 
 
