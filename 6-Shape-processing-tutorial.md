@@ -229,7 +229,22 @@ Where the activation function in the code is:
 
 The template for setting the convolution for performing the process can be edited in the _Receptive Field List_ by choosing the folder **RFV2**.
 
-The template is composed by two gaussian filters, the gaussian filter with negative value of A is for make more sharp the activations. Is important to keep the angle of the filter unmodified, because the system will rotate the filter automatically.
+The template is composed of two gaussian filters; the gaussian filter with a negative value of A is for making the activations sharp. Is important to keep the angle of the filter unmodified because the system will rotate the filter automatically, and also, *the filter should be in the north*. The template for the angular filter is shown in the next figure:
+
+<img src="https://user-images.githubusercontent.com/23487475/204960338-0549fcc6-69dd-42ac-97f7-b03c147e2e2f.png" width=60%/>
+
+The results will depend on the configuration of the filters; if the filters have a small value of $\sigma$, the results will show thin corners, as shown in the image; in this case, the filter is a center-surround ON-OFF filter:
+
+![image](https://user-images.githubusercontent.com/23487475/204965826-09fdbfa8-87bb-41e7-8135-fe249d935e38.png)
+
+When the second filter has some negative value of A, the activations are less intense than when there is no value of A in the surrounding filter. 
+In the next image, there is another set of filters, the first experiment shows a narrow activation produced with another ON-OFF center-surround filter, and the second is only a gaussian with a wide value of $\sigma$ producing a smooth activation in the corners:
+
+![image](https://user-images.githubusercontent.com/23487475/204966476-b3769746-ca64-4702-b7d3-0049a16121d5.png)
+
+
+
+
 
 
 
