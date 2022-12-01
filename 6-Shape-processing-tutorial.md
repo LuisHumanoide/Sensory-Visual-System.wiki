@@ -3,7 +3,8 @@
 
 The simple cells of V1 are selective to the borders with specific orientations
 
-![image](https://user-images.githubusercontent.com/23487475/204123713-facf85d7-d075-4f63-ba21-b79efe48dbd5.png)
+<img src="https://user-images.githubusercontent.com/23487475/204123713-facf85d7-d075-4f63-ba21-b79efe48dbd5.png" width=40%/>
+
 
 To achieve this behavior in computation, convolutions are performed with Gabor filters for each orientation. It's relevant to mention that we obtain 2 types of simple cells here, those which have a receptive field with excitatory zones in the middle and those which have excitatory zones in the periphery.
 
@@ -88,11 +89,11 @@ Finally, the activations of the simple cells are located at the right of the V1 
 # V1 Complex Cells
 ## Spatial invariance of edges
 
-There is nothing to configure in this stage, but anyways, there is an explanation of how the process works:
+There is nothing to configure at this stage, but anyways, there is an explanation of how the process works:
 
 The receptive fields of the complex cells of V1 are invariant to the position of edges, this means they will have a similar activation if an oriented bar is in the middle or not of the receptive field, as shown in the next figure:
 
-![image](https://user-images.githubusercontent.com/23487475/204207364-36bc4dd7-5568-4386-91b0-58f4c5eb6f5b.png)
+<img src="https://user-images.githubusercontent.com/23487475/204207364-36bc4dd7-5568-4386-91b0-58f4c5eb6f5b.png" width=40%/>
 
 To achieve this, the activations of each oriented simple cell of different phases $\phi$ are squared and summed.
 
@@ -129,7 +130,7 @@ Finally, the visualization of the Complex Cell activations is located at the rig
 # V1 Hypercomplex Cells
 V1 Hypercomplex cells perform the selectivity to the border with a specific length
 
-![image](https://user-images.githubusercontent.com/23487475/204405085-e628a7f7-c5d9-41bf-8880-3b5b851b1347.png)
+<img src="https://user-images.githubusercontent.com/23487475/204405085-e628a7f7-c5d9-41bf-8880-3b5b851b1347.png" width=40%/>
 
 For this, an end-stopped filter is used; this filter consists of two inhibitory regions and, in the middle, an excitatory region.
 
@@ -165,13 +166,16 @@ However, the setting of this filter can allow a lot of freedom, so it is importa
 
 The Hypercomplex cells images are located at the right of the Complex Cells activations; the _summation of hypercomplex cells_ is the merge of every hypercomplex cell bank. 
 
+
+***
+
 # V2 Angular Cells
 
 ## Selectivity to corners with specific angles
 
 The selectivity of corners with specific angles is performed by joining the orientation maps from V1:
 
-![image](https://user-images.githubusercontent.com/23487475/204922654-d28da556-7469-4da0-b7ea-263c96bc14de.png)
+<img src="https://user-images.githubusercontent.com/23487475/204922654-d28da556-7469-4da0-b7ea-263c96bc14de.png" width=40%/>
 
 Two images from V1 are convolved with filters indicating the direction of the border (Because each border has two directions):
 
@@ -274,6 +278,9 @@ public void visualize() {
     }
 ```
 
+Finally, the place of the V2 Angular activations is right to the V1 Hypercomplex cells.
+
+<img src="https://user-images.githubusercontent.com/23487475/204969327-623b0155-69aa-4fc8-8522-9a9df529440e.png" width=30%/>
 
 
 
