@@ -242,6 +242,38 @@ In the next image, there is another set of filters, the first experiment shows a
 
 ![image](https://user-images.githubusercontent.com/23487475/204966476-b3769746-ca64-4702-b7d3-0049a16121d5.png)
 
+## Visualizing the activations
+
+In the case of setting the system for 4 orientations, the activations are shown by groups of activations of 45,90,135 and 180 degrees; for that, all the matrices with a certain aperture are merged into one matrix, this code in _V2AngularCells.java_ performs the merge process
+
+```java
+public void mergeCells(int x1, int x2) {
+        for (int i = 0; i < V2Bank.AC[x1][x2].mergedAC.length; i++) {
+            V2Bank.AC[x1][x2].mergedAC[i] = MatrixUtils.maxSum(V2Bank.AC[x1][x2].Cells[i]);
+        }
+    }
+```
+
+For showing only the activations of all matrices of certain aperture but different directions, we need to modify the code for visualizing these matrices; that code is in the method _visualize()_ , where we need to uncomment the commented code and comment the original code:
+
+```java
+public void visualize() {
+        for (int x0 = 0; x0 < Config.gaborBanks; x0++) {
+            for (int i = 0; i < V2Bank.AC[0][0].mergedAC.length; i++) {
+                Visualizer.setImage(V2Bank.AC[x0][0].mergedAC[i], "Angular Cells L", Visualizer.getRow("HC") + 1, i, "AC");
+                Visualizer.setImage(V2Bank.AC[x0][1].mergedAC[i], "Angular Cells R", Visualizer.getRow("HC") + 2, i, "AC");
+            }
+        }
+        //Uncomment for visualizing the activations of only one aperture and different directions
+        /*
+        int angularIndex=3;
+        for (int i = 0; i < V2Bank.AC[0][0].Cells[0].length; i++) {
+                Visualizer.setImage(V2Bank.AC[0][0].Cells[angularIndex][i].mat, "Angular Cells L", Visualizer.getRow("HC")+1, i, "AC");
+                Visualizer.setImage(V2Bank.AC[0][1].Cells[angularIndex][i].mat, "Angular Cells R", Visualizer.getRow("HC")+1, i, "AC");
+        }*/
+    }
+```
+
 
 
 
