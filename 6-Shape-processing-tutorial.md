@@ -322,6 +322,22 @@ However, at the time of visualizing in the program, we need to make adjustments 
 
 ![image](https://user-images.githubusercontent.com/23487475/204993315-3177e61b-9f4f-4c83-bff3-91ad0e2e357d.png)
 
+### Visualizing the activations
+
+The activations are located to the right of the V2 angular activations.
+
+![image](https://user-images.githubusercontent.com/23487475/205406055-5804a535-65ea-4316-85bc-f060b9f97eda.png)
+
+It's important to mention that the curvature activation visualization is merged; this is to say, all the curvatures with different directions are joined into one matrix with all curvatures. 
+
+# V4 Simple Shape Cells
+
+In this process, we obtain the activations to a simple shape pattern of only one scale; for that, the previous activations (Corners and curvatures) are labeled as:
+
+* For angular activations : `a(n1)(n2)-(i1)(i2)` where $n1$ is the index of type of gabor filter, $n2$ is the index of eye. $i1$ is the index of aperture, and $i2$ is the index of direction; for example, the names could be like: `a00-10`,`a00-23`,`a01-22`.
+
+* For curvature activations: Similar to the previous point but the format is `c(n1)(n2`
+
 
 
 
