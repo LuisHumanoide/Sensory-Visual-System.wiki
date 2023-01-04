@@ -290,7 +290,7 @@ To perform the selectivity to specific curvatures, the model consists of several
 
 Where the activation is proportional to the multiplication of a matrix from V1 convolved with each Gabor filter:
 
-$$ C_{R,\theta}= (M*G_{R,\theta}) \circ (M*G_{R,\theta +\Delta\theta}) \circ (M*G_{R,\theta - \Delta\theta}) \circ (M*G_{R,\theta + 2\Delta\theta}) \circ (M*G_{R,\theta - 2\Delta\theta}) ... $$
+$$ C_{R,\theta}= (M * G_{R,\theta} ) \circ ( M * G_{ R, \theta + \Delta\theta} ) \circ (M * G_{ R, \theta - \Delta\theta} )  \circ ( M * G_{R,\theta + 2\Delta\theta} ) \circ ( M * G_{R,\theta - 2\Delta\theta} )  ... $$
 
 For generating the curvature filters, we need to use the _Curvature editor_, but before that, we need to configure some of the `<curvatureImageHeight>` and `<curvatureImageWidth>` values in _Configuration.xml_ and set as the same as `<dimensions>`; this is to have a good reference for setting the curvature radius and using it in the system:
 
@@ -336,7 +336,33 @@ In this process, we obtain the activations to a simple shape pattern of only one
 
 * For angular activations : `a(n1)(n2)-(i1)(i2)` where $n1$ is the index of type of gabor filter, $n2$ is the index of eye. $i1$ is the index of aperture, and $i2$ is the index of direction; for example, the names could be like: `a00-10`,`a00-23`,`a01-22`.
 
-* For curvature activations: Similar to the previous point but the format is `c(n1)(n2`
+* For curvature activations: Similar to the previous point, but the format is `c(n1)(n2)`
+
+For editing the receptive fields of V4, we need to open the tool _Receptive Field List_, and we need to make sure that the folder **RFV4** is selected. Then we can set the gaussian filters that will be part of the simple shape receptive field; the next image shows the receptive field for detecting a simple triangle:
+
+![image](https://user-images.githubusercontent.com/23487475/210661989-0f234d33-1e31-48a8-8003-0e00294475ef.png)
+ 
+The indexes `a0-13`, `a0-01`, and `a0-06` were chosen using this image as a reference for four Gabor orientations, where the vertical numbers correspond to the index _i1_ and the horizontal to _i2_ for the angular activations: 
+
+![image](https://user-images.githubusercontent.com/23487475/210662532-f7f1ece1-ab8e-41cc-a670-b5eebeff8bf4.png)
+
+To clarify more, the next image is shown the V2 angular patch associated with the combination:
+
+![image](https://user-images.githubusercontent.com/23487475/210663021-7d339a73-2d0b-426a-a9d5-d6b1cc51abbe.png)
+
+### Simple shape patches with different scales
+
+When a simple shape patch is designed, we can save the file with different scales to have different scale activations. To achieve that, it is necessary to write in the field `Scales` the values of the scales separated by a comma, like this:
+
+![image](https://user-images.githubusercontent.com/23487475/210663457-81403a0d-8074-4b89-8c4f-3ffc0e06be7c.png)
+
+Then the files will be saved with this name, where after the _ is written the scale number, this will be necessary for joining all the activations with the same name but different scale numbers:
+
+
+![image](https://user-images.githubusercontent.com/23487475/210663822-1932abca-3de3-4d54-92bd-37b609922da7.png)
+
+
+
 
 
 
