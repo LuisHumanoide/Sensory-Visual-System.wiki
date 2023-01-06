@@ -361,6 +361,10 @@ Then the files will be saved with this name, where after the _ is written the sc
 
 ![image](https://user-images.githubusercontent.com/23487475/210663822-1932abca-3de3-4d54-92bd-37b609922da7.png)
 
+The result can be seen in the next image, which shows the simple scale patches and the multi-scale patches:
+
+![image](https://user-images.githubusercontent.com/23487475/210922348-e2320985-e31f-4d08-ae30-b1b1c7096c54.png)
+
 
 
 
