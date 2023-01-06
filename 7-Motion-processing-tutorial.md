@@ -36,6 +36,10 @@ The visualization is shown as the following, at the right of the V1 motion:
 
 ![image](https://user-images.githubusercontent.com/23487475/210930775-394bf94e-2333-4de7-912f-c95a6c6bb1c2.png)
 
+# Pattern motion in MT
+
+The way the pattern motion is calculated is using the Intersection of constraints, 
+
 
 
 
