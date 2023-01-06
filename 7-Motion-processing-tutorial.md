@@ -18,4 +18,9 @@ if we want to activate or deactivate the difference operation, we need to go to 
 	<MTMotionSubs>1</MTMotionSubs>
 ```
 
+The visualization of the activation is shown as follows where each square represents one direction, and the directions are $2n$, where $n$ is the number of orientations:
+
+![image](https://user-images.githubusercontent.com/23487475/210928950-fe590f96-d015-4493-b469-9559ffbbb680.png)
+
+
 
